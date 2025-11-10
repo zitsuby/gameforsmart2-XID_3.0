@@ -1,0 +1,76 @@
+===============================================
+GAME INVITE NOTIFICATION AUTO-CLEANUP
+===============================================
+
+QUICK SETUP (5 MENIT):
+
+1. RUN DATABASE MIGRATION
+   - Buka Supabase Dashboard → SQL Editor
+   - Copy & paste isi file: scripts/migrations/cleanup_game_invite_notifications.sql
+   - Run script
+   - Selesai!
+
+2. DEPLOY CODE
+   - Push/deploy code ke production
+   - Hooks sudah auto-enable di NotificationProvider
+   - Tidak perlu konfigurasi tambahan
+
+3. TEST
+   - Buat game session
+   - Invite player
+   - End game
+   - Check: notifikasi invite otomatis hilang ✅
+
+===============================================
+
+CARA KERJA:
+
+Backend (Auto):
+  Host end game → Update status='ended' → Trigger cleanup → Notif terhapus
+
+Frontend (Real-time):
+  Session ended event → Hook detect → Update UI → Notif hilang
+
+===============================================
+
+FILES CREATED:
+
+Backend:
+  ✅ scripts/migrations/cleanup_game_invite_notifications.sql
+
+Frontend:
+  ✅ hooks/use-game-invite-cleanup.tsx
+  ✅ lib/notification-cleanup.ts
+  ✅ components/notification-provider.tsx (updated)
+
+Docs:
+  ✅ docs/GAME_INVITE_CLEANUP.md
+  ✅ README_CLEANUP_IMPLEMENTATION.md
+  ✅ examples/host-game-cleanup-example.tsx
+  ✅ tests/game-invite-cleanup.test.md
+  ✅ IMPLEMENTATION_SUMMARY.md
+
+===============================================
+
+USAGE (HOST PAGE):
+
+// Cukup ini saja, cleanup otomatis:
+await supabase
+  .from("game_sessions")
+  .update({ status: "ended", ended_at: new Date().toISOString() })
+  .eq("id", sessionId);
+
+// Notifikasi invite otomatis terhapus! ✅
+
+===============================================
+
+TROUBLESHOOTING:
+
+Notif tidak hilang?
+→ Check trigger: SELECT * FROM pg_trigger WHERE tgname LIKE '%cleanup%';
+→ Manual cleanup: cleanupGameInviteNotificationsForSession(sessionId)
+
+===============================================
+
+STATUS: ✅ READY TO USE
+

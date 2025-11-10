@@ -1,0 +1,25 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /dashboard/
+Disallow: /_next/
+Disallow: /auth/
+Disallow: /play-active/
+Disallow: /host/
+Disallow: /results/
+Disallow: /edit/
+
+# Allow important pages for SEO
+Allow: /
+Allow: /company/
+Allow: /products/
+Allow: /support/
+
+# Crawl-delay
+Crawl-delay: 1
+
+# Host
+Host: https://gameforsmart.vercel.app
+
+# Sitemap
+Sitemap: https://gameforsmart.vercel.app/sitemap.xml

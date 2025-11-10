@@ -1,0 +1,1356 @@
+{
+  "friends": {
+    "title": "Friends",
+    "subtitle": "Manage your friends and social connections",
+    "tabs": {
+      "friends": "Friends",
+      "requests": "Requests",
+      "sent": "Sent",
+      "blocked": "Blocked",
+      "search": "Find Friends"
+    },
+    "actions": {
+      "addFriend": "Add Friend",
+      "acceptRequest": "Accept",
+      "declineRequest": "Decline",
+      "blockUser": "Block User",
+      "unblockUser": "Unblock User",
+      "removeFriend": "Remove Friend",
+      "viewAll": "View All Friends",
+      "findFriends": "Find Friends"
+    },
+    "status": {
+      "online": "Online",
+      "offline": "Offline",
+      "pending": "Pending",
+      "accepted": "Friends",
+      "blocked": "Blocked",
+      "declined": "Declined"
+    },
+    "messages": {
+      "noFriends": "No friends yet",
+      "noRequests": "No friend requests",
+      "noPendingRequests": "No pending requests",
+      "noBlockedUsers": "No blocked users",
+      "searchPlaceholder": "Search friends...",
+      "userSearchPlaceholder": "Search users by username or name...",
+      "startTyping": "Start typing to search for users",
+      "noUsersFound": "No users found",
+      "searchTooShort": "Search query must be at least 2 characters long",
+      "mutualFriends": "{count} mutual friends",
+      "lastActive": "Last active {time}",
+      "requestSent": "Friend request sent successfully",
+      "requestAccepted": "Friend request accepted successfully",
+      "requestDeclined": "Friend request declined successfully",
+      "userBlocked": "User blocked successfully",
+      "userUnblocked": "User unblocked successfully",
+      "friendRemoved": "Friend removed successfully",
+      "removeFriendConfirm": "Are you sure you want to remove this friend? This action cannot be undone.",
+      "friendshipExists": "Friendship already exists",
+      "cannotAddSelf": "Cannot send friend request to yourself",
+      "requestAlreadySent": "You have already sent a friend request to this user",
+      "alreadyFriends": "You are already friends with this user",
+      "friendshipBlocked": "This user has blocked you or you have blocked them",
+      "canAddAfterDecline": "You can send a new friend request since the previous one was declined",
+      "loading": "Loading...",
+      "searching": "Searching..."
+    }
+  },
+  "profile": {
+    "title": "Profile Settings",
+    "subtitle": "Manage your account settings and preferences",
+    "personal": {
+      "title": "Personal Information",
+      "subtitle": "Update your personal details",
+      "username": "Username",
+      "usernamePlaceholder": "Enter your username",
+      "email": "Email",
+      "fullName": "Full Name",
+      "fullNamePlaceholder": "Enter your full name",
+      "phone": "Phone Number",
+      "phonePlaceholder": "Enter your phone number",
+      "location": "Location",
+      "locationPlaceholder": "Enter your location",
+      "school": "School/Institution",
+      "schoolPlaceholder": "Enter your school or institution",
+      "bio": "Bio",
+      "bioPlaceholder": "Tell us about yourself...",
+      "birthDate": "Birth Date",
+      "profilePicture": "Profile Picture",
+      "uploadImage": "Upload Image",
+      "changeAvatar": "Change Avatar",
+      "removeAvatar": "Remove Avatar",
+      "emailNote": "Email cannot be changed",
+      "country": "Country",
+      "countryPlaceholder": "Select country",
+      "address": "Address",
+      "addressPlaceholder": "Search your address",
+      "addressNote": "Type to search for an address or enter manually",
+      "locationPreview": "Location Preview",
+      "joinedDate": "Joined",
+      "yearsOld": "years old",
+      "optional": "(Optional)"
+    },
+    "preferences": {
+      "title": "Preferences",
+      "subtitle": "Customize your experience",
+      "language": "Language",
+      "languageSubtitle": "Choose your preferred language",
+      "theme": "Theme",
+      "themeSubtitle": "Choose your preferred theme",
+      "notifications": "Notifications",
+      "notificationsSubtitle": "Manage your notification preferences"
+    },
+    "security": {
+      "title": "Security",
+      "subtitle": "Manage your account security",
+      "changePassword": "Change Password",
+      "twoFactor": "Two-Factor Authentication",
+      "sessions": "Active Sessions",
+      "deleteAccount": "Delete Account",
+      "accountSecurity": "Account Security",
+      "securityDescription": "Manage your account security settings",
+      "signOut": "Sign Out",
+      "deleteWarning": "Deleting your account will permanently remove all your data."
+    },
+    "actions": {
+      "save": "Save",
+      "saving": "Saving...",
+      "cancel": "Cancel",
+      "back": "Back to Dashboard",
+      "signOut": "Sign Out",
+      "dashboard": "Dashboard",
+      "login": "Login"
+    },
+    "messages": {
+      "saveSuccess": "Profile updated successfully!",
+      "saveError": "Failed to update profile",
+      "uploadSuccess": "Image uploaded successfully!",
+      "uploadError": "Failed to upload image",
+      "invalidFile": "Please select a valid image file",
+      "fileTooLarge": "File size must be less than 5MB",
+      "accessDenied": "Please log in first to access your profile"
+    }
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Welcome back",
+    "stats": {
+      "myQuizzes": "My Quizzes",
+      "totalGames": "Total Games",
+      "bestScore": "Best Score",
+      "userMap": "User Map",
+      "viewMap": "View Map →"
+    },
+    "search": {
+      "title": "Explore Quizzes",
+      "placeholder": "Search quiz or creator",
+      "category": "Category",
+      "allCategories": "All Categories",
+      "selectCategory": "Select Category",
+      "searchQuiz": "Search Quiz"
+    },
+    "tabs": {
+      "publicQuiz": "Quiz",
+      "myQuizzes": "My Quiz",
+      "history": "History"
+    },
+    "quiz": {
+      "questions": "Questions",
+      "category": "Category",
+      "language": "Language",
+      "played": "Played",
+      "host": "Host",
+      "tryout": "Tryout",
+      "edit": "Edit",
+      "delete": "Delete",
+      "noQuestions": "Quiz has no questions",
+      "myQuiz": "My Quiz",
+      "by": "by",
+      "deleteSuccess": "Success",
+      "deleteSuccessDescription": "Quiz deleted successfully",
+      "deleteError": "Failed to delete quiz"
+    },
+    "deleteDialog": {
+      "title": "Delete Quiz",
+      "description": "Are you sure you want to delete the quiz",
+      "warning": "This action cannot be undone and will permanently delete all quiz data.",
+      "confirmDelete": "Yes, Delete"
+    },
+    "results": {
+      "noPublicQuizzes": "No public quizzes yet",
+      "noPublicQuizzesDescription": "Be the first to create a Public Quiz!",
+      "noMyQuizzes": "No quizzes yet",
+      "noMyQuizzesDescription": "Create your first quiz to get started!",
+      "noQuizzesFound": "No quizzes found",
+      "noQuizzesFoundDescription": "Try a different keyword or change the category filter",
+      "noMyQuizzesFoundDescription": "Try a different keyword",
+      "quizzesFound": "quizzes found",
+      "page": "Page",
+      "of": "of"
+    },
+    "history": {
+      "title": "Latest game history",
+      "allHistory": "All History",
+      "noHistory": "No game history yet",
+      "noHistoryDescription": "You haven't participated in any quizzes yet.",
+      "noMatchingHistory": "No matching history found",
+      "tryDifferentFilter": "Try adjusting your filter criteria",
+      "filterAll": "All Games",
+      "filterHost": "Host Games",
+      "filterPlayer": "Player Games",
+      "sortOldest": "Sort by oldest first",
+      "sortNewest": "Sort by newest first",
+      "showingResults": "Showing",
+      "ofTotal": "of",
+      "games": "games",
+      "host": "Host",
+      "player": "Player",
+      "score": "Score",
+      "viewDetail": "View Details"
+    },
+    "navigation": {
+      "menu": "Menu",
+      "createQuiz": "Create Quiz",
+      "joinGame": "Join Game",
+      "join": "Join",
+      "editProfile": "Edit Profile",
+      "dashboard": "Dashboard",
+      "history": "History",
+      "myReports": "My Reports",
+      "groups": "Groups",
+      "friends": "Friends",
+      "profile": "Profile",
+      "evaluation": "Evaluation"
+    },
+    "categories": {
+      "all": "All Categories",
+      "general": "General",
+      "science": "Science",
+      "math": "Mathematics",
+      "history": "History",
+      "geography": "Geography",
+      "language": "Language",
+      "technology": "Technology",
+      "sports": "Sports",
+      "entertainment": "Entertainment",
+      "business": "Business"
+    },
+    "languages": {
+      "all": "All Languages",
+      "indonesia": "Indonesia",
+      "english": "English"
+    }
+  },
+  "join": {
+    "navigation": {
+      "back": "Back"
+    },
+    "loading": {
+      "title": "Joining Game...",
+      "subtitle": "Processing scanned QR code",
+      "page": "Loading join page..."
+    },
+    "form": {
+      "title": "Join Game",
+      "subtitle": "Enter Game PIN to join",
+      "gamePinLabel": "Game PIN",
+      "gamePinPlaceholder": "123456",
+      "joinButton": "Join Game",
+      "joiningButton": "Joining..."
+    },
+    "links": {
+      "noPin": "Don't have a Game PIN?",
+      "createQuiz": "Create your own quiz",
+      "haveAccount": "Already have an account?",
+      "signIn": "Sign in here"
+    },
+    "errors": {
+      "createProfile": "Failed to create profile",
+      "invalidPin": "Invalid Game PIN",
+      "gameFinished": "Game is finished",
+      "gameStarted": "Game has started and does not allow new players to join",
+      "usernameExists": "Your username is already taken in this game",
+      "joinFailed": "Failed to join game",
+      "generalError": "Failed to join game. Please try again",
+      "detail": "Detail"
+    }
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "warning": "Warning",
+    "info": "Info",
+    "confirm": "Confirm",
+    "yes": "Yes",
+    "no": "No",
+    "ok": "OK",
+    "close": "Close",
+    "cancel": "Cancel",
+    "loadingDashboard": "Loading dashboard..."
+  },
+  "gameControl": {
+    "title": "GameforSmart",
+    "gameTimer": "Game Timer",
+    "totalTime": "Total : {{minutes}} minutes",
+    "timeLeft": "{{time}}",
+    "endingSoon": "ENDING SOON!",
+    "timeRunningOut": "Time running out",
+    "gameInProgress": "Game in progress",
+    "gameControls": "Game Controls",
+    "endGame": "End Game",
+    "ending": "Ending...",
+    "totalQuestions": "Questions",
+    "activePlayers": "Players",
+    "timeElapsed": "Time Passed",
+    "players": "Players",
+    "playerProgress": "Players",
+    "noPlayerData": "No player data yet",
+    "progress": "Progress",
+    "questions": "Answered",
+    "gameNotFound": "Game not found",
+    "backToDashboard": "Back to Dashboard",
+    "redirecting": "Redirecting to game...",
+    "loadingGameControl": "Loading game control...",
+    "gameEnded": "Game ended!",
+    "failedToEndGame": "Failed to end game",
+    "failedToLoadData": "Failed to load game data",
+    "minutes": "m"
+  },
+  "editQuiz": {
+    "title": "Edit Quiz",
+    "subtitle": "Update your interactive quiz",
+    "back": "Back",
+    "saveChanges": "Save",
+    "saving": "Saving...",
+    "tabs": {
+      "quizInfo": "Quiz Information",
+      "quizInfoDesc": "Basic quiz details",
+      "questions": "Questions",
+      "questionsDesc": "{{count}} questions"
+    },
+    "preview": {
+      "title": "Quiz Preview",
+      "subtitle": "Your quiz summary",
+      "titleField": "Title",
+      "notSet": "Title not set",
+      "category": "Category",
+      "language": "Language",
+      "status": "Status",
+      "public": "Public",
+      "private": "Private",
+      "questions": "Questions",
+      "visibility": "Visibility",
+      "questionsPreview": "Questions Preview",
+      "noQuestionsPreview": "No questions to preview"
+    },
+    "navigator": {
+      "title": "Question Navigator",
+      "subtitle": "Click to jump to question",
+      "progress": "Progress"
+    },
+    "info": {
+      "title": "Quiz Information",
+      "subtitle": "Update basic details for your quiz",
+      "quizTitle": "Quiz Title",
+      "required": "*",
+      "titlePlaceholder": "Enter an engaging quiz title...",
+      "description": "Description",
+      "descriptionPlaceholder": "Describe this quiz to help players understand the topic...",
+      "quizImage": "Quiz Image (Optional)",
+      "imageNote": "Upload an image to enhance your quiz appearance. The image will be displayed on the dashboard and during gameplay.",
+      "category": "Category",
+      "categorySelect": "Select category",
+      "language": "Language",
+      "languageSelect": "Select language",
+      "visibility": {
+        "public": "Public Quiz",
+        "private": "Private Quiz",
+        "publicDesc": "Quiz can be viewed and played by all users",
+        "privateDesc": "Only you can view and host this quiz"
+      }
+    },
+    "questions": {
+      "title": "Quiz Questions",
+      "subtitle": "Edit and manage your quiz questions",
+      "addQuestion": "Question",
+      "noQuestions": "No Questions Yet",
+      "noQuestionsDesc": "Start editing your quiz by adding questions manually",
+      "addManualQuestion": "Add Manual Question",
+      "questionNumber": "Question {{number}}",
+      "timePoints": "{{time}}s • {{points}} points",
+      "questionText": "Question Text",
+      "questionTextPlaceholder": "Enter an engaging and clear question...",
+      "questionImage": "Question Image",
+      "uploadImageSoon": "Upload image (coming soon)",
+      "timeSeconds": "Time (seconds)",
+      "points": "Points",
+      "answerChoices": "Answer Choices ({{count}})",
+      "add": "Add",
+      "correct": "Correct",
+      "answerPlaceholder": "Answer {{letter}}",
+      "backToInfo": "Back to Info",
+      "saveQuiz": "Save Quiz",
+      "previous": "Previous",
+      "next": "Next",
+      "questionCounter": "{{current}} of {{total}}"
+    },
+    "confirmSave": {
+      "title": "Confirm Save Quiz",
+      "description": "Make sure the quiz information is correct before saving.",
+      "summary": "Quiz Summary",
+      "titleField": "Title:",
+      "descriptionField": "Description:",
+      "questionsField": "Questions:",
+      "categoryField": "Category:",
+      "languageField": "Language:",
+      "statusField": "Status:",
+      "noDescription": "No description",
+      "questionsCount": "{{count}} questions",
+      "warningTitle": "Warning!",
+      "titleNotSet": "• Quiz title is not set",
+      "noQuestionsAdded": "• No questions added yet",
+      "cancel": "Cancel",
+      "yesSave": "Yes, Save Quiz"
+    },
+    "deleteQuestion": {
+      "title": "Delete Question",
+      "description": "Are you sure you want to delete this question? This action cannot be undone.",
+      "dontAsk": "Don't ask again",
+      "cancel": "Cancel",
+      "delete": "Delete"
+    },
+    "deleteAnswer": {
+      "title": "Delete Answer",
+      "description": "Are you sure you want to delete this answer? This action cannot be undone.",
+      "dontAsk": "Don't ask again",
+      "cancel": "Cancel",
+      "delete": "Delete"
+    },
+    "messages": {
+      "saved": "Quiz saved successfully",
+      "saveFailed": "Failed to save quiz. Please try again.",
+      "quizNotFound": "Quiz not found",
+      "noAccess": "The quiz you're looking for doesn't exist or you don't have access.",
+      "loadingAuth": "Loading authentication...",
+      "loadingQuiz": "Loading quiz...",
+      "templateDownloaded": "Excel template downloaded successfully",
+      "templateDownloadFailed": "Failed to download template",
+      "questionsExported": "Successfully exported {{count}} questions to Excel",
+      "failedExportQuestions": "Failed to export questions to Excel",
+      "exportedQuiz": "Exported Quiz"
+    },
+    "buttons": {
+      "template": "Template"
+    }
+  },
+  "createQuiz": {
+    "title": "Create New Quiz",
+    "subtitle": "Follow the steps to create an engaging quiz",
+    "backToDashboard": "Back",
+    "wizard": {
+      "steps": {
+        "info": {
+          "title": "Quiz Information",
+          "description": "Basic quiz details"
+        },
+        "generate": {
+          "title": "AI Generation",
+          "description": "Generate questions with AI"
+        },
+        "questions": {
+          "title": "Edit Questions",
+          "description": "Review and edit questions"
+        },
+        "preview": {
+          "title": "Preview & Save",
+          "description": "Final review and save"
+        }
+      }
+    },
+    "excel": {
+      "downloadTemplate": "Template",
+      "downloadTemplateTitle": "Download template Excel for import questions",
+      "import": "Import",
+      "importTitle": "Import questions from Excel file",
+      "importing": "Importing...",
+      "export": "Export",
+      "exportTitle": "Export {{count}} questions to Excel file"
+    },
+    "tabs": {
+      "info": "Quiz Information",
+      "infoSubtitle": "Basic quiz information",
+      "generate": "Generate AI",
+      "generateSubtitle": "Create with AI",
+      "questions": "Questions",
+      "questionsSubtitle": "{{count}} questions {{status}}"
+    },
+    "info": {
+      "title": "Quiz Information",
+      "subtitle": "Setup basic details for your quiz",
+      "quizTitle": "Quiz Title",
+      "quizTitlePlaceholder": "Enter a title for your quiz...",
+      "required": "*",
+      "description": "Description",
+      "descriptionPlaceholder": "Describe your quiz to help players understand the topic...",
+      "image": "Quiz Image (Optional)",
+      "imageDescription": "Upload an image to make your quiz look better. The image will be displayed in the dashboard and when playing.",
+      "category": "Category",
+      "categoryPlaceholder": "Select category",
+      "language": "Language",
+      "languagePlaceholder": "Select language",
+      "visibility": {
+        "public": "Public Quiz",
+        "private": "Private Quiz",
+        "publicDescription": "Quiz can be viewed and played by all users",
+        "privateDescription": "Only you can view and host this quiz"
+      },
+      "actions": {
+        "cancel": "Cancel",
+        "nextToGenerate": "Next to Generate AI"
+      }
+    },
+    "generate": {
+      "title": "Generate with AI",
+      "subtitle": "Create quiz questions using AI",
+      "prompt": "Describe the Quiz you want to create",
+      "promptPlaceholder": "Example: Create a quiz about history of Indonesia with 10 multiple choice questions, focus on important events...",
+      "settings": {
+        "title": "AI Settings",
+        "generateMetadata": "Auto-fill Metadata",
+        "generateMetadataDescription": "will create title, description, and select category",
+        "questionCount": "Question Count",
+        "randomizeAnswers": "Randomize Answers",
+        "randomizeAnswersDescription": "The correct answer will be randomized",
+        "aiModel": "AI Model"
+      },
+      "actions": {
+        "generate": "Generate with AI",
+        "generating": {
+          "thinking": "AI is thinking...",
+          "analyzing": "Analyzing topic...",
+          "creating": "Creating questions...",
+          "almostDone": "Almost done..."
+        },
+        "back": "Back",
+        "questions": "Questions ({{count}})"
+      },
+      "method": {
+        "title": "Select Method",
+        "subtitle": "How would you like to create your quiz?",
+        "ai": {
+          "title": "AI Generation",
+          "description": "Describe your quiz topic and let AI create questions automatically",
+          "badges": {
+            "fast": "Fast",
+            "smart": "Smart",
+            "recommended": "Recommended"
+          }
+        },
+        "excel": {
+          "title": "Import from Excel",
+          "description": "Upload an Excel file with pre-prepared questions and answers",
+          "badges": {
+            "bulk": "Bulk",
+            "organized": "Organized"
+          }
+        },
+        "manual": {
+          "title": "Create Manually",
+          "description": "Build your quiz from scratch with full control over every detail",
+          "badges": {
+            "custom": "Custom",
+            "flexible": "Flexible"
+          }
+        }
+      },
+      "prompts": {
+        "aiGeneration": "Write prompt to create quiz with AI",
+        "aiPromptPlaceholder": "Example: Create a quiz about Indonesian history about specific events."
+      },
+      "buttons": {
+        "downloadTemplate": "Download Template",
+        "exportQuestions": "Export Questions",
+        "template": "Template"
+      },
+      "editor": {
+        "questionNavigator": "Question Navigator",
+        "addQuestion": "Question",
+        "noQuestionsYet": "No questions yet",
+        "noQuestionsDescription": "Your questions will appear here",
+        "addFirstQuestion": "Add First Question",
+        "reviewEditQuestions": "Edit Questions",
+        "reviewImportedQuestions": "Edit Questions",
+        "createQuestions": "Create Questions",
+        "currentQuestion": "Current",
+        "answeredQuestion": "Complete",
+        "unansweredQuestion": "Incomplete",
+        "progress": "Progress",
+        "questionCounter": "{{current}} of {{total}}",
+        "previous": "Previous",
+        "next": "Next",
+        "questionPlaceholder": "Enter question...",
+        "questionLabel": "Question",
+        "answersLabel": "Answers",
+        "correctLabel": "Correct",
+        "addImageButton": "Add Image",
+        "pointsLabel": "Points:",
+        "autoFillInfo": "Auto-fill Information",
+        "questionsLabel": "questions",
+        "soalLabel": "soal",
+        "createNewQuiz": "Create New Quiz",
+        "manualDescription": "Start by adding your first question or use the AI helper"
+      },
+      "wizard": {
+        "selectMethod": "Select Method",
+        "methodDescription": "How to create your quiz",
+        "quizDetails": "Quiz Details",
+        "basicQuizDetails": "Basic quiz details",
+        "generateWithAI": "Generate with AI",
+        "generateQuestionsAI": "Generate questions with AI",
+        "importFromExcel": "Import from Excel",
+        "importFromExcelFile": "Import from Excel file",
+        "editQuiz": "Edit Quiz",
+        "reviewEditQuestions": "edit questions",
+        "previewSave": "Preview & Save",
+        "finalReviewSave": "Final review and save",
+        "reviewAIQuestions": "edit your AI-generated questions",
+        "reviewImportedQuestions": "edit your imported questions",
+        "buildManually": "Make your questions manually"
+      },
+      "labels": {
+        "visibility": "Visibility",
+        "category": "Category",
+        "language": "Language",
+        "public": "Public",
+        "private": "Private"
+      },
+      "messages": {
+        "questionsGenerated": "{{count}} questions generated successfully",
+        "errorGenerating": "Failed to generate questions",
+        "loginRequired": "You must be logged in to create a quiz",
+        "addOneQuestion": "Please add at least one question",
+        "quizCreatedSuccess": "Quiz created successfully",
+        "failedCreateQuiz": "Failed to create quiz",
+        "questionsImported": "Imported {{count}} questions from Excel",
+        "failedImportExcel": "Failed to import Excel file. Please check the format.",
+        "templateDownloaded": "Excel template downloaded successfully",
+        "failedDownloadTemplate": "Failed to download template",
+        "questionsExported": "Successfully exported {{count}} questions to Excel",
+        "failedExportQuestions": "Failed to export questions to Excel",
+        "aiGeneratedQuiz": "AI Generated Quiz",
+        "aiGeneratedDescription": "Quiz generated with AI assistance",
+        "importedQuiz": "Imported Quiz",
+        "importedDescription": "Quiz imported from Excel file",
+        "exportedQuiz": "Exported Quiz"
+      },
+      "preview": {
+        "title": "Preview & Save",
+        "questionsPreview": "Questions Preview",
+        "noQuestionsPreview": "No questions to preview yet"
+      }
+    },
+    "questions": {
+      "title": "Questions",
+      "subtitle": "{{count}} questions",
+      "noQuestions": "No questions yet",
+      "addQuestion": "Add Question",
+      "emptyState": {
+        "title": "No Questions Yet",
+        "description": "Quiz must have at least <strong>5 questions</strong> to be saved. Start by adding questions manually or use AI to generate automatically.",
+        "addManually": "Add Question Manually",
+        "generateAI": "Generate with AI"
+      },
+      "question": {
+        "title": "Question {{number}}",
+        "timePoints": "{{time}}s • {{points}} points",
+        "minimum": "{{current}}/5 minimum",
+        "text": "Question Text",
+        "textPlaceholder": "Enter a question that is interesting and clear...",
+        "image": "Question Image",
+        "uploadImage": "Upload Image",
+        "uploading": "Uploading...",
+        "time": "Time (seconds)",
+        "points": "Points"
+      },
+      "answers": {
+        "title": "Answer Options ({{count}})",
+        "add": "Add",
+        "correct": "Correct",
+        "answerPlaceholder": "Answer {{letter}}",
+        "imageOptional": "Image (optional)"
+      },
+      "navigation": {
+        "back": "Back",
+        "questionCounter": "{{current}} of {{total}}",
+        "createQuiz": "Create Quiz {{status}}"
+      }
+    },
+    "preview": {
+      "title": "Preview Quiz",
+      "subtitle": "Quiz summary",
+      "titleLabel": "Title",
+      "titleNotFilled": "Title not filled",
+      "category": "Category",
+      "language": "Language",
+      "public": "Public",
+      "private": "Private",
+      "questionsCount": "{{count}} questions {{status}}",
+      "questionsMin": "(min: 5)"
+    },
+    "navigator": {
+      "title": "Question Navigator",
+      "subtitle": "Click to go directly to the question",
+      "progress": "Progress"
+    },
+    "confirmation": {
+      "title": "Confirm Create New Quiz",
+      "description": "Review your quiz details before saving. Make sure all information is correct and complete.",
+      "quizInfo": "Quiz Information",
+      "questionStatus": "Question Status",
+      "clickToEdit": "Click number to edit directly",
+      "fix": "Fix",
+      "needToFill": "Need to Fill:",
+      "fillTitle": "Fill title",
+      "addQuestions": "Add at least 5 questions",
+      "addMoreQuestions": "Add {{count}} more questions",
+      "fillIncompleteQuestions": "Fill {{count}} questions that are not valid",
+      "actions": {
+        "close": "Close",
+        "confirm": "Confirm",
+        "notReady": "Quiz Not Ready"
+      }
+    },
+    "deleteConfirmation": {
+      "title": "Delete Question",
+      "description": "Are you sure you want to delete this question? This action cannot be undone.",
+      "skipConfirmation": "Don't ask again",
+      "cancel": "Cancel",
+      "delete": "Delete"
+    },
+    "exitConfirmation": {
+      "title": "Leave Quiz Creation?",
+      "description": "You have unsaved questions and progress. Do you want to leave and lose all your work?",
+      "keepWorking": "Keep Working",
+      "yesLeave": "Yes, Leave",
+      "clearDraft": "Clear saved draft",
+      "clearDraftDescription": "This will remove your saved progress from local storage",
+      "currentProgress": "Current Progress:",
+      "titleLabel": "Title:",
+      "questionsCreated": "questions created",
+      "draftSaved": "Draft saved in local storage"
+    },
+    "validation": {
+      "title": "Quiz Incomplete",
+      "description": "Here is a list of sections that need to be completed before the quiz can be created:"
+    },
+    "messages": {
+      "draftLoaded": "Draft Loaded",
+      "draftLoadedDescription": "Draft quiz has been loaded from local storage",
+      "templateDownloaded": "Template Excel successfully downloaded: {{fileName}}",
+      "templateDownloadFailed": "Failed to Download Template",
+      "importSuccess": "{{count}} questions successfully imported from Excel",
+      "importFailed": "Failed to Import Excel",
+      "exportSuccess": "Questions successfully exported to file: {{fileName}}",
+      "exportFailed": "Failed to Export Excel",
+      "noQuestionsToExport": "No questions to export. Create questions first.",
+      "quizIncomplete": "Quiz must have at least 5 questions to be saved",
+      "questionIncomplete": "Question {{number}} is incomplete: {{issues}}",
+      "questionIssues": {
+        "emptyText": "question text is empty",
+        "emptyAnswers": "some answers are empty",
+        "noCorrectAnswer": "no correct answer selected"
+      },
+      "createdSuccessfully": "Quiz created successfully",
+      "createFailed": "Failed to create quiz: {{error}}",
+      "aiGenerateSuccess": "{{count}} questions have been generated",
+      "aiGenerateFailed": "Failed to Generate Quiz",
+      "aiApiKeyError": "API key Gemini not configured properly. Please contact administrator.",
+      "aiQuotaError": "API quota has been exhausted. Please try again later.",
+      "aiTokenExhausted": "AI tokens exhausted. Please try again later or use a lighter model.",
+      "aiTokenLimitExceeded": "Request too large for selected model. Please reduce question count or use a model with higher capacity.",
+      "aiInvalidResponse": "AI did not generate valid questions. Please try with a different prompt.",
+      "aiNetworkError": "Failed to process response from server. Please check your internet connection.",
+      "aiSetupHelp": "Check the documentation in docs/gemini-api-setup.md for how to setup the Gemini API key"
+    }
+  },
+  "results": {
+    "loading": "Loading results...",
+    "error": "Error Occurred",
+    "back": "Back",
+    "resultsNotFound": "Results Not Found",
+    "gameSessionInvalid": "Game session is invalid or has ended.",
+    "statistics": "Statistics",
+    "restart": "Restart",
+    "export": "Export",
+    "dashboard": "Dashboard",
+    "viewAnswerDetails": "Details",
+    "share": "Share",
+    "playAgain": "Play Again",
+    "winnersPodium": "CHAMPIONS",
+    "first": "1st",
+    "second": "2nd",
+    "third": "3rd",
+    "leaderboard": "Leaderboard",
+    "players": "Players",
+    "average": "Average",
+    "s": "s",
+    "from": "from",
+    "questions": "questions",
+    "joinedAt": "Joined",
+    "points": "points",
+    "gameSummary": "Game Summary",
+    "totalPlayers": "Total Players",
+    "totalQuestions": "Total Questions",
+    "highestScore": "Highest Score",
+    "duration": "Duration (minutes)",
+    "yourResults": "Your Results",
+    "congratulations": "Congratulations on completing the game!",
+    "rank": "Rank",
+    "totalPoints": "Total Points",
+    "correct": "Correct",
+    "averageTime": "Average Time",
+    "fastest": "Fastest",
+    "allAnswers": "All Answers",
+    "shareMessage": "🎉 I got rank #{{rank}} out of {{total}} players with {{points}} points in GameforSmart!",
+    "resultsCopied": "Results copied to clipboard successfully!",
+    "answerDetails": {
+      "title": "Your Answer Details",
+      "loadingTitle": "Loading Answer Details",
+      "loadingSubtitle": "Analyzing your answer results...",
+      "dataNotFound": "Data Not Found",
+      "dataNotFoundDesc": "Answer details cannot be loaded.",
+      "backToResults": "Back to Results",
+      "questionsAnswered": "Questions Answered",
+      "totalTime": "Total Time",
+      "averageTime": "Average Time",
+      "dataNotAvailable": "Data not available",
+      "answerDetailsPerQuestion": "Answer Details Per Question",
+      "yourAnswerIsCorrect": "Your Answer is Correct",
+      "theCorrectAnswer": "The Correct Answer",
+      "yourAnswer": "Your Answer",
+      "correctAnswer": "Correct Answer",
+      "yourCorrectAnswer": "Your Correct Answer",
+      "notAnswered": "Not answered",
+      "question": "Question",
+      "timeUnits": {
+        "hour": "h",
+        "minute": "m",
+        "second": "s"
+      }
+    },
+    "questionStats": {
+      "title": "Question Statistics",
+      "loadingTitle": "Loading Question Statistics",
+      "loadingSubtitle": "Analyzing participant answer data...",
+      "accessDenied": "Access Denied",
+      "accessDeniedDesc": "Only the host can view question statistics.",
+      "totalQuestions": "Total Questions",
+      "totalAnswers": "Total Answers",
+      "correctAnswers": "Correct Answers",
+      "questionStatisticsDetails": "Question Statistics Details",
+      "question": "Question",
+      "correctAnswer": "Correct Answer:",
+      "accuracyLevel": "Accuracy Level",
+      "correct": "correct",
+      "incorrect": "incorrect",
+      "noAnswersYet": "No answers yet for this question"
+    }
+  },
+  "history": {
+    "title": "Game History",
+    "backToDashboard": "Dashboard",
+    "loadingHistory": "Loading game history...",
+    "historyNotFound": "History not found",
+    "pleaseLoginFirst": "Please log in first",
+    "login": "Login",
+    "stats": {
+      "totalGames": "Total Games",
+      "averageScore": "Average Score",
+      "totalHosting": "Total Hosting",
+      "hostLabel": "Host",
+      "playerLabel": "Player",
+      "fromMultiplayerGames": "From multiplayer games",
+      "hostedGames": "Hosted games"
+    },
+    "listTitle": "History List",
+    "totalFound": "Total {{count}} games found",
+    "search": {
+      "placeholder": "Search by title or creator...",
+      "sortOldestFirst": "Oldest first",
+      "sortNewestFirst": "Newest first"
+    },
+    "tabs": {
+      "all": "All",
+      "host": "Host",
+      "player": "Player"
+    },
+    "emptyStates": {
+      "noHistory": "No game history yet",
+      "noHistoryDesc": "Play some quizzes to see history here!",
+      "exploreQuizzes": "Explore Quizzes",
+      "noHostHistory": "No hosting history yet",
+      "noHostHistoryDesc": "Host some quizzes to see history here!",
+      "hostQuiz": "Host Quiz",
+      "noPlayerHistory": "No player history yet",
+      "noPlayerHistoryDesc": "Join some quizzes to see history here!",
+      "joinGame": "Join Game",
+      "noMatchingHistory": "No matching history",
+      "noMatchingHostHistory": "No matching hosting history",
+      "noMatchingPlayerHistory": "No matching player history",
+      "tryDifferentKeyword": "Try a different keyword"
+    },
+    "gameCard": {
+      "score": "Score",
+      "host": "Host",
+      "player": "Player",
+      "viewDetail": "View Details"
+    }
+  },
+  "map": {
+    "title": "Global User Map",
+    "subtitle": "See the distribution of GameforSmart users around the world",
+    "backToDashboard": "Dashboard",
+    "search": {
+      "placeholder": "Search by name or location...",
+      "filterCountry": "Filter Country"
+    },
+    "countries": {
+      "all": "🌍 All",
+      "indonesia": "🇮🇩 Indonesia",
+      "unitedStates": "🇺🇸 United States",
+      "unitedKingdom": "🇬🇧 United Kingdom",
+      "canada": "🇨🇦 Canada",
+      "australia": "🇦🇺 Australia",
+      "germany": "🇩🇪 Germany",
+      "france": "🇫🇷 France",
+      "japan": "🇯🇵 Japan",
+      "southKorea": "🇰🇷 South Korea",
+      "china": "🇨🇳 China",
+      "india": "🇮🇳 India",
+      "brazil": "🇧🇷 Brazil",
+      "mexico": "🇲🇽 Mexico",
+      "spain": "🇪🇸 Spain",
+      "italy": "🇮🇹 Italy",
+      "netherlands": "🇳🇱 Netherlands",
+      "singapore": "🇸🇬 Singapore",
+      "malaysia": "🇲🇾 Malaysia",
+      "thailand": "🇹🇭 Thailand",
+      "philippines": "🇵🇭 Philippines",
+      "vietnam": "🇻🇳 Vietnam"
+    }
+  },
+  "hostSettings": {
+    "header": {
+      "title": "Host Settings",
+      "subtitle": "Configure game settings for quiz"
+    },
+    "form": {
+      "title": "Game Settings",
+      "timeLimit": "Total Time Limit",
+      "minutes": "Minutes",
+      "hours": "Hours",
+      "numberOfQuestions": "Number of Questions",
+      "numQuestions": "{{count}} questions",
+      "allQuestionsCount": "All questions ({{count}})",
+      "gameEndMode": "Game End Mode",
+      "firstToFinish": "First to Finish",
+      "firstToFinishDesc": "Game ends when one player finishes",
+      "waitForTimer": "Wait for Timer",
+      "waitForTimerDesc": "All players wait until time runs out",
+      "allowJoinAfterStart": "Allow Join After Game Starts",
+      "allowJoinTitle": "Allow players to join after game starts",
+      "allowJoinDesc": "If enabled, players can still join using PIN even if the game is already running"
+    },
+    "actions": {
+      "cancel": "Cancel",
+      "continue": "Continue",
+      "saving": "Saving...",
+      "backToDashboard": "Back to Dashboard"
+    },
+    "loading": {
+      "message": "Loading settings..."
+    },
+    "errors": {
+      "quizNotFound": "Quiz not found",
+      "loadingData": "An error occurred while loading data",
+      "incompleteData": "Incomplete data",
+      "invalidTime": "Time must be at least 1",
+      "saveFailedMessage": "Failed to save: {{message}}",
+      "databaseError": "Database error: {{code}}",
+      "errorDetails": "Error: {{details}}",
+      "unrecognizedError": "An unrecognized error occurred",
+      "saveFailed": "Failed to save settings",
+      "genericSaveError": "An error occurred while saving. Please try again."
+    },
+    "success": {
+      "settingsSaved": "Settings saved successfully"
+    }
+  },
+  "host": {
+    "navigation": {
+      "backToSettings": "Settings"
+    },
+    "quiz": {
+      "questions": "Questions",
+      "players": "Players",
+      "time": "Minutes",
+      "maker": "Maker",
+      "host": "Host",
+      "public": "Public",
+      "private": "Private",
+      "yourQuiz": "Your Quiz"
+    },
+    "buttons": {
+      "startGame": "Start Game",
+      "starting": "Starting...",
+      "joinAsPlayer": "Join as Player"
+    },
+    "countdown": {
+      "startingIn": "Starting in {{seconds}} seconds...",
+      "getReady": "Get ready!"
+    },
+    "players": {
+      "title": "Players ({{count}})",
+      "subtitle": "List of players who have joined",
+      "waiting": "Waiting for players...",
+      "sharePin": "Share Game PIN to invite players"
+    },
+    "gamePin": {
+      "title": "Game PIN",
+      "subtitle": "Share with players",
+      "scanQR": "Scan QR Code"
+    },
+    "errors": {
+      "quizNotFound": "Quiz not found",
+      "noPermission": "You don't have permission to host this quiz",
+      "noQuestions": "This quiz has no questions yet",
+      "loadSession": "Error occurred while loading session",
+      "setupRequired": "Please set up game settings first",
+      "copyLink": "Failed to copy link",
+      "kickPlayer": "Failed to kick player",
+      "kickPlayerGeneral": "Error occurred while kicking player",
+      "endSession": "Failed to end session",
+      "saveSettings": "Failed to save settings"
+    },
+    "success": {
+      "linkCopied": "Link copied successfully!",
+      "playerKicked": "{{nickname}} has been kicked from the session",
+      "sessionEnded": "Session ended successfully",
+      "settingsSaved": "Settings saved successfully"
+    },
+    "dialogs": {
+      "kickPlayer": {
+        "title": "Kick Player",
+        "description": "Are you sure you want to kick {{nickname}} from this session?"
+      },
+      "cancel": "Cancel",
+      "kick": "Kick",
+      "save": "Save"
+    },
+    "settings": {
+      "title": "Game Settings",
+      "description": "Configure game settings according to your preferences",
+      "gameTime": "Game Time",
+      "timePlaceholder": "Enter time in {{unit}}",
+      "minutes": "Minutes",
+      "hours": "Hours",
+      "numberOfQuestions": "Number of Questions",
+      "selectQuestions": "Select number of questions",
+      "allQuestions": "All questions",
+      "numQuestions": "{{count}} questions",
+      "allQuestionsCount": "All questions ({{count}})",
+      "gameEndMode": "Game End Mode",
+      "firstToFinish": "First to Finish",
+      "firstToFinishDesc": "Game ends when one player finishes",
+      "waitForTimer": "Wait for Timer",
+      "waitForTimerDesc": "All players wait until time runs out",
+      "allowJoinAfterStart": "Allow Join After Game Starts",
+      "allowJoinTitle": "Allow players to join after game starts",
+      "allowJoinDesc": "If enabled, players can still join using PIN even though the game is running"
+    }
+  },
+  "waitingRoomPlayer": {
+    "header": {
+      "players": "players",
+      "status": {
+        "waiting": "Waiting",
+        "active": "Active",
+        "finished": "Finished"
+      }
+    },
+    "quiz": {
+      "questions": "Questions",
+      "players": "Players",
+      "minutes": "Minutes"
+    },
+    "waiting": {
+      "title": "Waiting for Host to Start Game",
+      "gamePin": "Game PIN"
+    },
+    "share": {
+      "whatsapp": "WhatsApp",
+      "telegram": "Telegram"
+    },
+    "actions": {
+      "leaveGame": "Leave Game"
+    },
+    "participants": {
+      "title": "Waiting Room",
+      "emptyMessage": "No players have joined yet",
+      "shareInvite": "Share the game PIN to invite friends!",
+      "you": "You"
+    },
+    "countdown": {
+      "title": "Starting in {{seconds}} seconds...",
+      "subtitle": "Get ready to play! 🎮"
+    },
+    "error": {
+      "title": "Error",
+      "gameNotFound": "Game not found",
+      "backToJoin": "Back to Join"
+    },
+    "toast": {
+      "leftRoom": "You have left the room",
+      "failedToLeave": "Failed to leave room",
+      "linkCopied": "Link copied successfully!",
+      "failedToCopy": "Failed to copy link"
+    }
+  },
+  "learnPlay": {
+    "loading": {
+      "authentication": "Loading authentication...",
+      "questions": "Loading questions..."
+    },
+    "errors": {
+      "sessionNotFound": "Learning session not found",
+      "loadingQuestions": "Failed to load questions",
+      "loadingData": "An error occurred while loading data",
+      "selectingAnswer": "An error occurred",
+      "finishingSession": "Failed to complete learning session"
+    },
+    "success": {
+      "completed": "Tryout completed!"
+    },
+    "navigation": {
+      "exit": "Exit",
+      "title": "Question Navigation",
+      "previous": "Previous",
+      "next": "Next",
+      "goToUnanswered": "Go to first unanswered question",
+      "nextUnanswered": "Next unanswered question",
+      "goToUnansweredShort": "Go to Unanswered"
+    },
+    "header": {
+      "practiceMode": "Practice Mode",
+      "learnMode": "Learn Mode",
+      "questions": "Questions"
+    },
+    "question": {
+      "title": "Question {{number}}",
+      "points": "points"
+    },
+    "progress": {
+      "question": "Question {{current}} of {{total}}",
+      "completed": "{{percent}}% completed",
+      "answered": "{{answered}} of {{total}} answered"
+    },
+    "sidebar": {
+      "progress": "Progress",
+      "answered": "answered",
+      "complete": "complete",
+      "questions": "Questions",
+      "legend": {
+        "current": "Current",
+        "answered": "Answered",
+        "unanswered": "Unanswered"
+      }
+    },
+    "actions": {
+      "backToDashboard": "Back to Dashboard",
+      "completeQuiz": "Submit"
+    },
+    "dialog": {
+      "completeTitle": "Complete the Tryout?",
+      "completeMessage": "You have answered {{answered}} of {{total}} questions. Are you sure you want to complete the Tryout now?",
+      "finish": "Finish"
+    }
+  },
+  "learnResults": {
+    "loading": {
+      "authentication": "Loading authentication...",
+      "results": "Loading tryout results..."
+    },
+    "error": {
+      "title": "Error",
+      "notFound": "Results not found"
+    },
+    "errors": {
+      "createSession": "Failed to create new session",
+      "createSessionGeneral": "An error occurred while creating new session"
+    },
+    "success": {
+      "restartSession": "Starting tryout with the same questions",
+      "copied": "Results successfully copied to clipboard!"
+    },
+    "header": {
+      "title": "Tryout Results"
+    },
+    "actions": {
+      "share": "Share",
+      "restart": "Restart",
+      "dashboard": "Dashboard",
+      "backToDashboard": "Back to Dashboard"
+    },
+    "summary": {
+      "title": "Tryout Complete!",
+      "subtitle": "Here are your learning results"
+    },
+    "stats": {
+      "totalPoints": "Total Points",
+      "accuracy": "Accuracy",
+      "correct": "Correct",
+      "averageTime": "Average Time"
+    },
+    "progress": {
+      "successRate": "Success Rate"
+    },
+    "learningSection": {
+      "title": "Learning Summary",
+      "totalQuestions": "Total Questions Completed",
+      "correctAnswers": "Correct Answers",
+      "wrongAnswers": "Wrong Answers",
+      "totalTime": "Total Time",
+      "averagePerQuestion": "Average per Question",
+      "totalPoints": "Total Points"
+    },
+    "answerSection": {
+      "title": "Your Answer Summary",
+      "subtitle": "Review your answers for each question",
+      "questionLabel": "Question {{number}}",
+      "yourAnswer": "Your Answer:",
+      "correctAnswer": "Correct Answer:",
+      "notAnswered": "Not answered"
+    },
+    "badges": {
+      "correct": "Correct",
+      "wrong": "Wrong",
+      "points": "points"
+    },
+    "timeUnits": {
+      "minute": "m",
+      "second": "s"
+    }
+  },
+  "learnSettings": {
+    "header": {
+      "title": "Tryout Settings",
+      "subtitle": "Set study settings for quiz \"{{title}}\""
+    },
+    "card": {
+      "title": "Learning Mode Settings",
+      "description": "Study mode allows you to practice taking quizzes independently."
+    },
+    "form": {
+      "timeLimit": "Total time limit (1-60 minutes)",
+      "minutes": "minutes",
+      "questionLimit": "Number of Questions",
+      "allQuestions": "All Questions ({{count}} questions)",
+      "questionsCount": "{{count}} Questions"
+    },
+    "info": {
+      "title": "About Tryout Mode",
+      "feature1": "You can take the quizzes independently to practice.",
+      "feature2": "Training results will not affect the public leaderboard.",
+      "feature3": "You can see the correct answer after completion.",
+      "feature4": "Suitable for exam preparation or improving understanding"
+    },
+    "actions": {
+      "back": "Back",
+      "start": "Start",
+      "starting": "Starting...",
+      "backToDashboard": "Back to Dashboard"
+    },
+    "loading": {
+      "authentication": "Loading authentication...",
+      "settings": "Loading learning settings..."
+    },
+    "success": {
+      "sessionCreated": "Learning session created successfully"
+    },
+    "errors": {
+      "quizNotFound": "Quiz not found",
+      "loadingError": "An error occurred while loading data",
+      "incompleteData": "Incomplete data",
+      "invalidTime": "Time must be between 1-60 minutes",
+      "saveFailed": "Failed to save",
+      "databaseError": "Database error",
+      "errorDetails": "Error",
+      "unknownError": "An unknown error occurred",
+      "saveSettings": "Failed to save settings"
+    }
+  },
+  "playActive": {
+    "header": {
+      "liveSession": "Live Quiz Session",
+      "gameMode": {
+        "firstFinish": "First Finish",
+        "timedMode": "Timed Mode"
+      },
+      "players": "Players"
+    },
+    "stats": {
+      "currentScore": "Current Score",
+      "yourRank": "Your Rank",
+      "answered": "Answered",
+      "doubtful": "Doubtful"
+    },
+    "question": {
+      "title": "Question {{number}}",
+      "points": "pts",
+      "flag": "Flag",
+      "removeFlag": "Remove Flag"
+    },
+    "sidebar": {
+      "progress": "Progress",
+      "answered": "answered",
+      "complete": "complete",
+      "questions": "Questions",
+      "pagination": {
+        "page": "Page"
+      },
+      "legend": {
+        "current": "Current",
+        "answered": "Answered",
+        "flagged": "Flagged",
+        "unanswered": "Unanswered"
+      }
+    },
+    "navigation": {
+      "previous": "Prev",
+      "next": "Next",
+      "completeQuiz": "Submit",
+      "progressText": "{{answered}} of {{total}}"
+    },
+    "dialog": {
+      "title": "Ready to Submit?",
+      "description": "You're about to submit your quiz.",
+      "firstFinishWarning": "First Finish Mode: Submitting will end the game for ALL players immediately!",
+      "flaggedQuestions": "You have {{count}} flagged question.",
+      "unansweredQuestions": "You haven't answered {{count}} question{{count, plural, one {} other {s}}}.",
+      "warningMessage": "Once submitted, you won’t be able to change your answers.",
+      "reviewAnswers": "Cancel",
+      "submitQuiz": "Submit"
+    },
+    "loading": {
+      "title": "Loading Game",
+      "subtitle": "Preparing questions for you..."
+    },
+    "error": {
+      "gameNotFound": "Game Not Found",
+      "gameNotAvailable": "The game session you're looking for is not available or has ended.",
+      "backToJoin": "Back to Join"
+    }
+  }
+}

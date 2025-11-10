@@ -1,0 +1,686 @@
+"use client"
+
+import { useState } from "react"
+import { Button } from "@/components/ui/button"
+import { Input } from "@/components/ui/input"
+import { Label } from "@/components/ui/label"
+import { Textarea } from "@/components/ui/textarea"
+import { Switch } from "@/components/ui/switch"
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
+import { Badge } from "@/components/ui/badge"
+import {
+  Sparkles,
+  Settings,
+  Info,
+  Lock,
+  Globe,
+  ArrowRight,
+  Eye,
+  Edit,
+  Trash2,
+  CheckCircle,
+  Camera,
+  ImagePlus,
+  X,
+} from "lucide-react"
+
+export default function QuizCreator() {
+  const [activeTab, setActiveTab] = useState("create")
+  const [quizData, setQuizData] = useState({
+    prompt: "buatkan saya matematika soal kalkulus 10 dan tambah tambahan 10",
+    generateMetadata: true,
+    randomizeAnswers: true,
+    questionCount: 20,
+    title: "",
+    description: "",
+    category: "umum",
+    language: "indonesia",
+    isPublic: false,
+  })
+
+  const [quizQuestions, setQuizQuestions] = useState([])
+  const [isGenerating, setIsGenerating] = useState(false)
+  const [currentQuestionIndex, setCurrentQuestionIndex] = useState(0)
+  const [questionImages, setQuestionImages] = useState({})
+  const [answerImages, setAnswerImages] = useState({})
+
+  const handleGenerate = async () => {
+    setIsGenerating(true)
+
+    // Simulate AI generation delay
+    await new Promise((resolve) => setTimeout(resolve, 3000))
+
+    // Mock generated questions
+    const mockQuestions = [
+      {
+        id: 1,
+        question: "Berapa hasil dari turunan fungsi f(x) = x³ + 2x² - 5x + 1?",
+        options: ["3x² + 4x - 5", "x² + 4x - 5", "3x² + 2x - 5", "3x³ + 4x² - 5x"],
+        correctAnswer: 0,
+        explanation:
+          "Turunan dari x³ adalah 3x², turunan dari 2x² adalah 4x, turunan dari -5x adalah -5, dan turunan dari konstanta adalah 0.",
+      },
+      {
+        id: 2,
+        question: "Integral dari ∫(2x + 3)dx adalah?",
+        options: ["x² + 3x + C", "2x² + 3x + C", "x² + 3x", "2x + 3 + C"],
+        correctAnswer: 0,
+        explanation: "Integral dari 2x adalah x², integral dari 3 adalah 3x, ditambah konstanta integrasi C.",
+      },
+      {
+        id: 3,
+        question: "Limit dari lim(x→0) (sin x)/x adalah?",
+        options: ["1", "0", "∞", "Tidak ada"],
+        correctAnswer: 0,
+        explanation: "Ini adalah limit fundamental trigonometri yang bernilai 1.",
+      },
+    ]
+
+    setQuizQuestions(mockQuestions)
+    setIsGenerating(false)
+    setActiveTab("preview")
+  }
+
+  return (
+    <div className="min-h-screen bg-gradient-to-br from-blue-50 via-white to-purple-50 p-4">
+      <div className="max-w-4xl mx-auto">
+        {/* Header */}
+        <div className="text-center mb-8 animate-in fade-in duration-700">
+          <div className="flex items-center justify-center gap-2 mb-4">
+            <div className="p-2 bg-gradient-to-r from-blue-500 to-purple-600 rounded-xl">
+              <Sparkles className="w-6 h-6 text-white" />
+            </div>
+            <h1 className="text-3xl font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
+              Quiz Creator AI
+            </h1>
+          </div>
+          <p className="text-gray-600 max-w-2xl mx-auto">
+            Buat quiz interaktif dengan mudah menggunakan kekuatan AI. Cukup deskripsikan topik yang diinginkan!
+          </p>
+        </div>
+
+        {/* Main Content */}
+        <Tabs value={activeTab} onValueChange={setActiveTab} className="w-full">
+          <TabsList className="grid w-full grid-cols-3 mb-8 bg-white/50 backdrop-blur-sm">
+            <TabsTrigger
+              value="create"
+              className="flex items-center gap-2 data-[state=active]:bg-white data-[state=active]:shadow-sm"
+            >
+              <Sparkles className="w-4 h-4" />
+              Buat dengan AI
+            </TabsTrigger>
+            <TabsTrigger
+              value="info"
+              className="flex items-center gap-2 data-[state=active]:bg-white data-[state=active]:shadow-sm"
+            >
+              <Settings className="w-4 h-4" />
+              Informasi Quiz
+            </TabsTrigger>
+            <TabsTrigger
+              value="preview"
+              className="flex items-center gap-2 data-[state=active]:bg-white data-[state=active]:shadow-sm"
+              disabled={quizQuestions.length === 0}
+            >
+              <Eye className="w-4 h-4" />
+              Preview Soal
+            </TabsTrigger>
+          </TabsList>
+
+          <div className="grid lg:grid-cols-2 gap-6">
+            {/* AI Generation Tab */}
+            <TabsContent value="create" className="mt-0">
+              <Card className="border-0 shadow-xl bg-white/80 backdrop-blur-sm animate-in slide-in-from-left duration-500">
+                <CardHeader className="pb-4">
+                  <CardTitle className="flex items-center gap-2 text-xl">
+                    <div className="p-1.5 bg-gradient-to-r from-blue-500 to-purple-600 rounded-lg">
+                      <Sparkles className="w-4 h-4 text-white" />
+                    </div>
+                    Buat dengan    AI
+                  </CardTitle>
+                  <CardDescription>Jelaskan Quiz yang ingin dibuat</CardDescription>
+                </CardHeader>
+                <CardContent className="space-y-6">
+                  <div className="space-y-2">
+                    <Textarea
+                      placeholder="Contoh: buatkan saya matematika soal kalkulus 10 dan tambah tambahan 10"
+                      value={quizData.prompt}
+                      onChange={(e) => setQuizData({ ...quizData, prompt: e.target.value })}
+                      className="min-h-[100px] resize-none border-gray-200 focus:border-blue-400 transition-colors"
+                    />
+                  </div>
+
+                  <div className="grid grid-cols-1 gap-4">
+                    <div className="flex items-center justify-between p-4 bg-blue-50 rounded-xl border border-blue-100">
+                      <div className="space-y-1">
+                        <Label className="text-sm font-medium text-blue-900">Hasilkan Metadata Quiz</Label>
+                        <p className="text-xs text-blue-700">
+                             AI akan membuat judul, deskripsi, dan memilih kategori yang sesuai
+                        </p>
+                      </div>
+                      <Switch
+                        checked={quizData.generateMetadata}
+                        onCheckedChange={(checked) => setQuizData({ ...quizData, generateMetadata: checked })}
+                      />
+                    </div>
+
+                    <div className="flex items-center justify-between p-4 bg-purple-50 rounded-xl border border-purple-100">
+                      <div className="space-y-1">
+                        <Label className="text-sm font-medium text-purple-900">Acak Posisi Jawaban</Label>
+                        <p className="text-xs text-purple-700">
+                          Posisi jawaban benar akan diacak dan tidak selalu di opsi pertama
+                        </p>
+                      </div>
+                      <Switch
+                        checked={quizData.randomizeAnswers}
+                        onCheckedChange={(checked) => setQuizData({ ...quizData, randomizeAnswers: checked })}
+                      />
+                    </div>
+                  </div>
+
+                  <div className="flex items-center justify-between p-4 bg-gray-50 rounded-xl border border-gray-100">
+                    <Label className="text-sm font-medium">Jumlah Pertanyaan</Label>
+                    <div className="flex items-center gap-2">
+                      <Input
+                        type="number"
+                        value={quizData.questionCount}
+                        onChange={(e) => setQuizData({ ...quizData, questionCount: Number.parseInt(e.target.value) })}
+                        className="w-20 text-center"
+                        min="1"
+                        max="50"
+                      />
+                      <Badge variant="secondary">{quizData.questionCount}</Badge>
+                    </div>
+                  </div>
+
+                  <Button
+                    onClick={handleGenerate}
+                    disabled={isGenerating}
+                    className="w-full bg-gradient-to-r from-blue-500 to-purple-600 hover:from-blue-600 hover:to-purple-700 text-white shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-[1.02] disabled:opacity-50 disabled:cursor-not-allowed disabled:transform-none"
+                    size="lg"
+                  >
+                    {isGenerating ? (
+                      <>
+                        <div className="w-4 h-4 mr-2 border-2 border-white border-t-transparent rounded-full animate-spin" />
+                        Generating Quiz...
+                      </>
+                    ) : (
+                      <>
+                        <Sparkles className="w-4 h-4 mr-2" />
+                        Hasilkan Quiz dengan    AI
+                        <ArrowRight className="w-4 h-4 ml-2" />
+                      </>
+                    )}
+                  </Button>
+                </CardContent>
+              </Card>
+            </TabsContent>
+
+            {/* Quiz Information Tab */}
+            <TabsContent value="info" className="mt-0">
+              <Card className="border-0 shadow-xl bg-white/80 backdrop-blur-sm animate-in slide-in-from-right duration-500">
+                <CardHeader className="pb-4">
+                  <CardTitle className="flex items-center gap-2 text-xl">
+                    <div className="p-1.5 bg-gradient-to-r from-green-500 to-blue-500 rounded-lg">
+                      <Info className="w-4 h-4 text-white" />
+                    </div>
+                    Informasi Quiz
+                  </CardTitle>
+                </CardHeader>
+                <CardContent className="space-y-6">
+                  <div className="space-y-2">
+                    <Label htmlFor="title" className="text-sm font-medium">
+                      Judul Quiz <span className="text-red-500">*</span>
+                    </Label>
+                    <Input
+                      id="title"
+                      placeholder="Masukkan judul quiz..."
+                      value={quizData.title}
+                      onChange={(e) => setQuizData({ ...quizData, title: e.target.value })}
+                      className="border-gray-200 focus:border-blue-400 transition-colors"
+                    />
+                  </div>
+
+                  <div className="space-y-2">
+                    <Label htmlFor="description" className="text-sm font-medium">
+                      Deskripsi <span className="text-gray-400">(Opsional)</span>
+                    </Label>
+                    <Textarea
+                      id="description"
+                      placeholder="Jelaskan tentang quiz ini..."
+                      value={quizData.description}
+                      onChange={(e) => setQuizData({ ...quizData, description: e.target.value })}
+                      className="min-h-[80px] resize-none border-gray-200 focus:border-blue-400 transition-colors"
+                    />
+                  </div>
+
+                  <div className="grid grid-cols-2 gap-4">
+                    <div className="space-y-2">
+                      <Label className="text-sm font-medium">Kategori</Label>
+                      <Select
+                        value={quizData.category}
+                        onValueChange={(value) => setQuizData({ ...quizData, category: value })}
+                      >
+                        <SelectTrigger className="border-gray-200 focus:border-blue-400">
+                          <SelectValue />
+                        </SelectTrigger>
+                        <SelectContent>
+                          <SelectItem value="umum">Umum</SelectItem>
+                          <SelectItem value="matematika">Matematika</SelectItem>
+                          <SelectItem value="sains">Sains</SelectItem>
+                          <SelectItem value="sejarah">Sejarah</SelectItem>
+                          <SelectItem value="bahasa">Bahasa</SelectItem>
+                        </SelectContent>
+                      </Select>
+                    </div>
+
+                    <div className="space-y-2">
+                      <Label className="text-sm font-medium">Bahasa</Label>
+                      <Select
+                        value={quizData.language}
+                        onValueChange={(value) => setQuizData({ ...quizData, language: value })}
+                      >
+                        <SelectTrigger className="border-gray-200 focus:border-blue-400">
+                          <SelectValue />
+                        </SelectTrigger>
+                        <SelectContent>
+                          <SelectItem value="indonesia">Indonesia</SelectItem>
+                          <SelectItem value="english">English</SelectItem>
+                        </SelectContent>
+                      </Select>
+                    </div>
+                  </div>
+
+                  <div className="p-4 bg-gray-50 rounded-xl border border-gray-100">
+                    <div className="flex items-center justify-between mb-3">
+                      <Label className="text-sm font-medium">Public Quiz</Label>
+                      <Switch
+                        checked={quizData.isPublic}
+                        onCheckedChange={(checked) => setQuizData({ ...quizData, isPublic: checked })}
+                      />
+                    </div>
+                    <p className="text-xs text-gray-600 mb-2">
+                      Izinkan pengguna lain untuk melihat dan menghost quiz ini
+                    </p>
+
+                    <div className="space-y-2 text-xs text-gray-500">
+                      <div className="flex items-center gap-2">
+                        <div className="w-1 h-1 bg-blue-400 rounded-full"></div>
+                        <span>{quizData.isPublic ? "Quiz Private" : "Quiz Private"}</span>
+                      </div>
+                      <div className="flex items-center gap-2">
+                        <div className="w-1 h-1 bg-blue-400 rounded-full"></div>
+                        <span>Hanya Anda yang dapat melihat dan menghost quiz ini</span>
+                      </div>
+                      <div className="flex items-center gap-2">
+                        <div className="w-1 h-1 bg-blue-400 rounded-full"></div>
+                        <span>Tidak muncul di halaman "Jelajah Quiz"</span>
+                      </div>
+                      <div className="flex items-center gap-2">
+                        <div className="w-1 h-1 bg-blue-400 rounded-full"></div>
+                        <span>Dapat diubah menjadi public kapan saja</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div className="flex gap-3 pt-4">
+                    <Button
+                      variant="outline"
+                      className="flex-1 border-gray-200 hover:bg-gray-50 bg-transparent"
+                      onClick={() => setActiveTab("create")}
+                    >
+                      Batal
+                    </Button>
+                    <Button className="flex-1 bg-gradient-to-r from-green-500 to-blue-500 hover:from-green-600 hover:to-blue-600 text-white shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-[1.02]">
+                      Selanjutnya
+                    </Button>
+                  </div>
+                </CardContent>
+              </Card>
+            </TabsContent>
+
+            {/* Quiz Preview Tab */}
+            <TabsContent value="preview" className="mt-0">
+              <div className="space-y-6">
+                <Card className="border-0 shadow-xl bg-white/80 backdrop-blur-sm animate-in slide-in-from-bottom duration-500">
+                  <CardHeader className="pb-4">
+                    <div className="flex items-center justify-between">
+                      <CardTitle className="flex items-center gap-2 text-xl">
+                        <div className="p-1.5 bg-gradient-to-r from-green-500 to-teal-500 rounded-lg">
+                          <Eye className="w-4 h-4 text-white" />
+                        </div>
+                        Preview Soal Quiz
+                      </CardTitle>
+                      <Badge variant="outline" className="bg-green-50 text-green-700 border-green-200">
+                        {quizQuestions.length} Soal
+                      </Badge>
+                    </div>
+                    <CardDescription>Review dan edit soal yang telah di-generate oleh AI</CardDescription>
+                  </CardHeader>
+                </Card>
+
+                {/* Single Question Display */}
+                {quizQuestions.length > 0 && (
+                  <Card className="border-0 shadow-lg bg-white/90 backdrop-blur-sm hover:shadow-xl transition-all duration-300">
+                    <CardContent className="p-6">
+                      <div className="flex items-start justify-between mb-4">
+                        <div className="flex items-center gap-3">
+                          <div className="w-10 h-10 bg-gradient-to-r from-blue-500 to-purple-600 rounded-full flex items-center justify-center text-white font-bold">
+                            {currentQuestionIndex + 1}
+                          </div>
+                          <div className="space-y-1">
+                            <Badge variant="secondary" className="text-xs">
+                              Multiple Choice
+                            </Badge>
+                            <p className="text-xs text-gray-500">
+                              Soal {currentQuestionIndex + 1} dari {quizQuestions.length}
+                            </p>
+                          </div>
+                        </div>
+                        <div className="flex gap-2">
+                          <Button size="sm" variant="ghost" className="h-8 w-8 p-0 hover:bg-blue-50">
+                            <Edit className="w-4 h-4 text-blue-600" />
+                          </Button>
+                          <Button size="sm" variant="ghost" className="h-8 w-8 p-0 hover:bg-red-50">
+                            <Trash2 className="w-4 h-4 text-red-600" />
+                          </Button>
+                        </div>
+                      </div>
+
+                      {/* Question with Photo Option */}
+                      <div className="mb-6">
+                        <div className="flex items-start gap-3 mb-4">
+                          <h3 className="text-xl font-semibold text-gray-800 leading-relaxed flex-1">
+                            {quizQuestions[currentQuestionIndex]?.question}
+                          </h3>
+                          <Button
+                            size="sm"
+                            variant="outline"
+                            className="h-8 w-8 p-0 hover:bg-blue-50 border-blue-200 bg-transparent"
+                            onClick={() => {
+                              // Simulate photo upload
+                              const questionId = `q_${currentQuestionIndex}`
+                              if (questionImages[questionId]) {
+                                const newImages = { ...questionImages }
+                                delete newImages[questionId]
+                                setQuestionImages(newImages)
+                              } else {
+                                setQuestionImages({
+                                  ...questionImages,
+                                  [questionId]: `/placeholder.svg?height=200&width=300&text=Gambar+Soal+${currentQuestionIndex + 1}`,
+                                })
+                              }
+                            }}
+                          >
+                            {questionImages[`q_${currentQuestionIndex}`] ? (
+                              <X className="w-4 h-4 text-red-600" />
+                            ) : (
+                              <ImagePlus className="w-4 h-4 text-blue-600" />
+                            )}
+                          </Button>
+                        </div>
+
+                        {/* Question Image Preview */}
+                        {questionImages[`q_${currentQuestionIndex}`] && (
+                          <div className="mb-4 p-3 bg-blue-50 rounded-lg border border-blue-200">
+                            <div className="flex items-center gap-2 mb-2">
+                              <Camera className="w-4 h-4 text-blue-600" />
+                              <span className="text-sm font-medium text-blue-800">Gambar Soal</span>
+                            </div>
+                            <img
+                              src={questionImages[`q_${currentQuestionIndex || "/placeholder.svg"}`]}
+                              alt={`Gambar soal ${currentQuestionIndex + 1}`}
+                              className="w-full max-w-sm h-32 object-cover rounded-lg border border-blue-200"
+                            />
+                          </div>
+                        )}
+                      </div>
+
+                      {/* Answer Options with Photo Options */}
+                      <div className="grid gap-3 mb-6">
+                        {quizQuestions[currentQuestionIndex]?.options.map((option, optionIndex) => {
+                          const answerId = `q_${currentQuestionIndex}_a_${optionIndex}`
+                          const isCorrect = optionIndex === quizQuestions[currentQuestionIndex]?.correctAnswer
+
+                          return (
+                            <div
+                              key={optionIndex}
+                              className={`p-4 rounded-lg border-2 transition-all duration-200 ${
+                                isCorrect
+                                  ? "bg-green-50 border-green-200 text-green-800"
+                                  : "bg-gray-50 border-gray-200 text-gray-700 hover:bg-gray-100"
+                              }`}
+                            >
+                              <div className="flex items-start gap-3 mb-3">
+                                <div
+                                  className={`w-8 h-8 rounded-full border-2 flex items-center justify-center font-semibold flex-shrink-0 ${
+                                    isCorrect
+                                      ? "bg-green-500 border-green-500 text-white"
+                                      : "border-gray-300 text-gray-500"
+                                  }`}
+                                >
+                                  {String.fromCharCode(65 + optionIndex)}
+                                </div>
+                                <span className="flex-1 text-base">{option}</span>
+                                <div className="flex items-center gap-2">
+                                  {isCorrect && <CheckCircle className="w-5 h-5 text-green-500" />}
+                                  <Button
+                                    size="sm"
+                                    variant="ghost"
+                                    className="h-6 w-6 p-0 hover:bg-white/50"
+                                    onClick={() => {
+                                      if (answerImages[answerId]) {
+                                        const newImages = { ...answerImages }
+                                        delete newImages[answerId]
+                                        setAnswerImages(newImages)
+                                      } else {
+                                        setAnswerImages({
+                                          ...answerImages,
+                                          [answerId]: `/placeholder.svg?height=120&width=160&text=Gambar+${String.fromCharCode(65 + optionIndex)}`,
+                                        })
+                                      }
+                                    }}
+                                  >
+                                    {answerImages[answerId] ? (
+                                      <X className="w-3 h-3 text-red-600" />
+                                    ) : (
+                                      <ImagePlus
+                                        className={`w-3 h-3 ${isCorrect ? "text-green-600" : "text-gray-600"}`}
+                                      />
+                                    )}
+                                  </Button>
+                                </div>
+                              </div>
+
+                              {/* Answer Image Preview */}
+                              {answerImages[answerId] && (
+                                <div className="ml-11 mt-2">
+                                  <div className="p-2 bg-white/70 rounded-lg border border-gray-200">
+                                    <div className="flex items-center gap-2 mb-2">
+                                      <Camera className="w-3 h-3 text-gray-600" />
+                                      <span className="text-xs text-gray-600">
+                                        Gambar Jawaban {String.fromCharCode(65 + optionIndex)}
+                                      </span>
+                                    </div>
+                                    <img
+                                      src={answerImages[answerId] || "/placeholder.svg"}
+                                      alt={`Gambar jawaban ${String.fromCharCode(65 + optionIndex)}`}
+                                      className="w-full max-w-xs h-20 object-cover rounded border"
+                                    />
+                                  </div>
+                                </div>
+                              )}
+                            </div>
+                          )
+                        })}
+                      </div>
+
+                      {quizQuestions[currentQuestionIndex]?.explanation && (
+                        <div className="p-4 bg-blue-50 rounded-lg border border-blue-100">
+                          <h4 className="font-semibold text-blue-900 mb-2 flex items-center gap-2">
+                            <Info className="w-4 h-4" />
+                            Penjelasan:
+                          </h4>
+                          <p className="text-blue-800 leading-relaxed">
+                            {quizQuestions[currentQuestionIndex]?.explanation}
+                          </p>
+                        </div>
+                      )}
+                    </CardContent>
+                  </Card>
+                )}
+
+                {/* Action Buttons */}
+                <div className="flex gap-4">
+                  <Button
+                    variant="outline"
+                    className="flex-1 border-gray-200 hover:bg-gray-50 bg-transparent"
+                    onClick={() => setActiveTab("create")}
+                  >
+                    Generate Ulang
+                  </Button>
+                  <Button
+                    variant="outline"
+                    className="flex-1 border-blue-200 hover:bg-blue-50 text-blue-600 bg-transparent"
+                    onClick={() => setActiveTab("info")}
+                  >
+                    Edit Info Quiz
+                  </Button>
+                  <Button className="flex-1 bg-gradient-to-r from-green-500 to-teal-500 hover:from-green-600 hover:to-teal-600 text-white shadow-lg hover:shadow-xl transition-all duration-300">
+                    Simpan Quiz
+                  </Button>
+                </div>
+              </div>
+            </TabsContent>
+
+            {/* Preview/Status Panel */}
+            <div className="lg:col-span-1">
+              <Card className="border-0 shadow-xl bg-white/80 backdrop-blur-sm animate-in fade-in duration-700 delay-300 sticky top-4">
+                <CardHeader className="pb-4">
+                  <CardTitle className="flex items-center gap-2 text-lg">
+                    <div className="p-1.5 bg-gradient-to-r from-orange-500 to-red-500 rounded-lg">
+                      {quizData.isPublic ? (
+                        <Globe className="w-4 h-4 text-white" />
+                      ) : (
+                        <Lock className="w-4 h-4 text-white" />
+                      )}
+                    </div>
+                    Preview Quiz
+                  </CardTitle>
+                </CardHeader>
+                <CardContent className="space-y-4">
+                  <div className="p-4 bg-gradient-to-r from-blue-50 to-purple-50 rounded-xl border border-blue-100">
+                    <h3 className="font-semibold text-gray-800 mb-2">{quizData.title || "Judul Quiz Anda"}</h3>
+                    <p className="text-sm text-gray-600 mb-3">
+                      {quizData.description || "Deskripsi quiz akan muncul di sini..."}
+                    </p>
+                    <div className="flex flex-wrap gap-2">
+                      <Badge variant="secondary" className="capitalize">
+                        {quizData.category}
+                      </Badge>
+                      <Badge variant="outline" className="capitalize">
+                        {quizData.language}
+                      </Badge>
+                      <Badge variant="outline">{quizData.questionCount} Soal</Badge>
+                      <Badge variant={quizData.isPublic ? "default" : "secondary"}>
+                        {quizData.isPublic ? "Public" : "Private"}
+                      </Badge>
+                    </div>
+                  </div>
+
+                  <div className="space-y-3">
+                    <h4 className="font-medium text-gray-800">Pengaturan AI:</h4>
+                    <div className="space-y-2 text-sm">
+                      <div className="flex items-center justify-between">
+                        <span className="text-gray-600">Generate Metadata</span>
+                        <Badge variant={quizData.generateMetadata ? "default" : "secondary"}>
+                          {quizData.generateMetadata ? "Aktif" : "Nonaktif"}
+                        </Badge>
+                      </div>
+                      <div className="flex items-center justify-between">
+                        <span className="text-gray-600">Acak Jawaban</span>
+                        <Badge variant={quizData.randomizeAnswers ? "default" : "secondary"}>
+                          {quizData.randomizeAnswers ? "Aktif" : "Nonaktif"}
+                        </Badge>
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* Question Navigation */}
+                  {quizQuestions.length > 0 && activeTab === "preview" && (
+                    <div className="space-y-4 pt-4 border-t border-gray-200">
+                      <h4 className="font-medium text-gray-800 flex items-center gap-2">
+                        <Eye className="w-4 h-4" />
+                        Navigasi Soal
+                      </h4>
+
+                      {/* Navigation Buttons */}
+                      <div className="flex gap-2 mb-3">
+                        <Button
+                          size="sm"
+                          variant="outline"
+                          onClick={() => setCurrentQuestionIndex(Math.max(0, currentQuestionIndex - 1))}
+                          disabled={currentQuestionIndex === 0}
+                          className="flex-1"
+                        >
+                          ← Sebelumnya
+                        </Button>
+                        <Button
+                          size="sm"
+                          variant="outline"
+                          onClick={() =>
+                            setCurrentQuestionIndex(Math.min(quizQuestions.length - 1, currentQuestionIndex + 1))
+                          }
+                          disabled={currentQuestionIndex === quizQuestions.length - 1}
+                          className="flex-1"
+                        >
+                          Selanjutnya →
+                        </Button>
+                      </div>
+
+                      {/* Question Number Grid */}
+                      <div className="grid grid-cols-5 gap-2">
+                        {quizQuestions.map((_, index) => (
+                          <Button
+                            key={index}
+                            size="sm"
+                            variant={index === currentQuestionIndex ? "default" : "outline"}
+                            onClick={() => setCurrentQuestionIndex(index)}
+                            className={`h-8 w-full text-xs ${
+                              index === currentQuestionIndex
+                                ? "bg-gradient-to-r from-blue-500 to-purple-600 text-white"
+                                : "hover:bg-blue-50"
+                            }`}
+                          >
+                            {index + 1}
+                          </Button>
+                        ))}
+                      </div>
+
+                      {/* Progress Indicator */}
+                      <div className="space-y-2">
+                        <div className="flex justify-between text-xs text-gray-600">
+                          <span>Progress</span>
+                          <span>
+                            {currentQuestionIndex + 1}/{quizQuestions.length}
+                          </span>
+                        </div>
+                        <div className="w-full bg-gray-200 rounded-full h-2">
+                          <div
+                            className="bg-gradient-to-r from-blue-500 to-purple-600 h-2 rounded-full transition-all duration-300"
+                            style={{ width: `${((currentQuestionIndex + 1) / quizQuestions.length) * 100}%` }}
+                          ></div>
+                        </div>
+                      </div>
+                    </div>
+                  )}
+                </CardContent>
+              </Card>
+            </div>
+          </div>
+        </Tabs>
+      </div>
+    </div>
+  )
+}

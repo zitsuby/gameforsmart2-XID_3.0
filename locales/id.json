@@ -1,0 +1,1345 @@
+{
+  "friends": {
+    "title": "Teman",
+    "subtitle": "Kelola teman dan koneksi sosial Anda",
+    "tabs": {
+      "friends": "Teman",
+      "requests": "Permintaan",
+      "sent": "Terkirim",
+      "blocked": "Diblokir",
+      "search": "Cari Teman"
+    },
+    "actions": {
+      "addFriend": "Tambah Teman",
+      "acceptRequest": "Terima",
+      "declineRequest": "Tolak",
+      "blockUser": "Blokir Pengguna",
+      "unblockUser": "Buka Blokir",
+      "removeFriend": "Hapus Teman",
+      "viewAll": "Lihat Semua Teman",
+      "findFriends": "Cari Teman"
+    },
+    "status": {
+      "online": "Online",
+      "offline": "Offline",
+      "pending": "Menunggu",
+      "accepted": "Teman",
+      "blocked": "Diblokir",
+      "declined": "Ditolak"
+    },
+    "messages": {
+      "noFriends": "Belum ada teman",
+      "noRequests": "Tidak ada permintaan pertemanan",
+      "noPendingRequests": "Tidak ada permintaan tertunda",
+      "noBlockedUsers": "Tidak ada pengguna yang diblokir",
+      "searchPlaceholder": "Cari teman...",
+      "userSearchPlaceholder": "Cari pengguna berdasarkan username atau nama...",
+      "startTyping": "Mulai mengetik untuk mencari pengguna",
+      "noUsersFound": "Tidak ada pengguna ditemukan",
+      "searchTooShort": "Pencarian harus minimal 2 karakter",
+      "mutualFriends": "{count} teman bersama",
+      "lastActive": "Terakhir aktif {time}",
+      "requestSent": "Permintaan pertemanan berhasil dikirim",
+      "requestAccepted": "Permintaan pertemanan berhasil diterima",
+      "requestDeclined": "Permintaan pertemanan berhasil ditolak",
+      "userBlocked": "Pengguna berhasil diblokir",
+      "userUnblocked": "Pengguna berhasil dibuka blokirnya",
+      "friendRemoved": "Teman berhasil dihapus",
+      "removeFriendConfirm": "Apakah Anda yakin ingin menghapus teman ini? Tindakan ini tidak dapat dibatalkan.",
+      "friendshipExists": "Pertemanan sudah ada",
+      "cannotAddSelf": "Tidak dapat mengirim permintaan pertemanan kepada diri sendiri",
+      "requestAlreadySent": "Anda sudah mengirim permintaan pertemanan ke user ini",
+      "alreadyFriends": "Anda sudah berteman dengan user ini",
+      "friendshipBlocked": "User ini telah memblokir Anda atau Anda telah memblokir user ini",
+      "canAddAfterDecline": "Anda dapat mengirim permintaan pertemanan baru karena yang sebelumnya ditolak",
+      "loading": "Memuat...",
+      "searching": "Mencari..."
+    }
+  },
+  "profile": {
+    "title": "Pengaturan Profil",
+    "subtitle": "Kelola pengaturan akun dan preferensi Anda",
+    "personal": {
+      "title": "Informasi Pribadi",
+      "subtitle": "Perbarui detail pribadi Anda",
+      "username": "Nama Pengguna",
+      "usernamePlaceholder": "Masukkan nama pengguna Anda",
+      "email": "Email",
+      "fullName": "Nama Lengkap",
+      "fullNamePlaceholder": "Masukkan nama lengkap Anda",
+      "phone": "Nomor Telepon",
+      "phonePlaceholder": "Masukkan nomor telepon Anda",
+      "location": "Lokasi",
+      "locationPlaceholder": "Masukkan lokasi Anda",
+      "school": "Sekolah/Institusi",
+      "schoolPlaceholder": "Masukkan sekolah atau institusi Anda",
+      "bio": "Bio",
+      "bioPlaceholder": "Ceritakan tentang diri Anda...",
+      "birthDate": "Tanggal Lahir",
+      "profilePicture": "Foto Profil",
+      "uploadImage": "Unggah Gambar",
+      "changeAvatar": "Ubah Avatar",
+      "removeAvatar": "Hapus Avatar",
+      "emailNote": "Email tidak dapat diubah",
+      "country": "Negara",
+      "countryPlaceholder": "Pilih negara",
+      "address": "Alamat",
+      "addressPlaceholder": "Cari alamat Anda",
+      "addressNote": "Ketik untuk mencari alamat atau masukkan secara manual",
+      "locationPreview": "Pratinjau Lokasi",
+      "joinedDate": "Bergabung",
+      "yearsOld": "tahun",
+      "optional": "(Opsional)"
+    },
+    "preferences": {
+      "title": "Preferensi",
+      "subtitle": "Sesuaikan pengalaman Anda",
+      "language": "Bahasa",
+      "languageSubtitle": "Pilih bahasa yang Anda inginkan",
+      "theme": "Tema",
+      "themeSubtitle": "Pilih tema yang Anda sukai",
+      "notifications": "Notifikasi",
+      "notificationsSubtitle": "Kelola preferensi notifikasi Anda"
+    },
+    "security": {
+      "title": "Keamanan",
+      "subtitle": "Kelola keamanan akun Anda",
+      "changePassword": "Ubah Kata Sandi",
+      "twoFactor": "Autentikasi Dua Faktor",
+      "sessions": "Sesi Aktif",
+      "deleteAccount": "Hapus Akun",
+      "accountSecurity": "Keamanan Akun",
+      "securityDescription": "Kelola pengaturan keamanan akun Anda",
+      "signOut": "Keluar",
+      "deleteWarning": "Menghapus akun Anda akan menghapus semua data secara permanen."
+    },
+    "actions": {
+      "save": "Simpan",
+      "saving": "Menyimpan...",
+      "cancel": "Batal",
+      "back": "Kembali ke Dashboard",
+      "signOut": "Keluar",
+      "dashboard": "Dashboard",
+      "login": "Masuk"
+    },
+    "messages": {
+      "saveSuccess": "Profil berhasil diperbarui!",
+      "saveError": "Gagal memperbarui profil",
+      "uploadSuccess": "Gambar berhasil diunggah!",
+      "uploadError": "Gagal mengunggah gambar",
+      "invalidFile": "Silakan pilih file gambar yang valid",
+      "fileTooLarge": "Ukuran file harus kurang dari 5MB",
+      "accessDenied": "Silakan login terlebih dahulu untuk mengakses profil Anda"
+    }
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Selamat datang kembali",
+    "stats": {
+      "myQuizzes": "Kuis Saya",
+      "totalGames": "Total Permainan",
+      "bestScore": "Skor Terbaik",
+      "userMap": "Peta Pengguna",
+      "viewMap": "Lihat Peta →"
+    },
+    "search": {
+      "title": "Jelajahi Kuis",
+      "placeholder": "Cari kuis atau pembuat",
+      "category": "Kategori",
+      "allCategories": "Semua Kategori",
+      "selectCategory": "Pilih Kategori",
+      "searchQuiz": "Cari Kuis"
+    },
+    "tabs": {
+      "publicQuiz": "Kuis",
+      "myQuizzes": "Kuis Saya",
+      "history": "Riwayat"
+    },
+    "quiz": {
+      "questions": "Pertanyaan",
+      "category": "Kategori",
+      "language": "Bahasa",
+      "played": "Dimainkan",
+      "host": "Host",
+      "tryout": "Tryout",
+      "edit": "Edit",
+      "delete": "Hapus",
+      "noQuestions": "Kuis tidak memiliki pertanyaan",
+      "myQuiz": "Kuis Saya",
+      "by": "oleh",
+      "deleteSuccess": "Berhasil",
+      "deleteSuccessDescription": "Kuis berhasil dihapus",
+      "deleteError": "Gagal menghapus kuis"
+    },
+    "deleteDialog": {
+      "title": "Hapus Kuis",
+      "description": "Apakah Anda yakin ingin menghapus kuis",
+      "warning": "Tindakan ini tidak dapat dibatalkan dan akan menghapus semua data kuis secara permanen.",
+      "confirmDelete": "Ya, Hapus"
+    },
+    "results": {
+      "noPublicQuizzes": "Belum ada kuis publik",
+      "noPublicQuizzesDescription": "Jadilah yang pertama membuat Kuis Publik!",
+      "noMyQuizzes": "Belum ada kuis",
+      "noMyQuizzesDescription": "Buat kuis pertama Anda untuk memulai!",
+      "noQuizzesFound": "Tidak ada kuis ditemukan",
+      "noQuizzesFoundDescription": "Coba kata kunci yang berbeda atau ubah filter kategori",
+      "noMyQuizzesFoundDescription": "Coba kata kunci yang berbeda",
+      "quizzesFound": "kuis ditemukan",
+      "page": "Halaman",
+      "of": "dari"
+    },
+    "history": {
+      "title": "Riwayat permainan terbaru",
+      "allHistory": "Semua Riwayat",
+      "noHistory": "Belum ada riwayat permainan",
+      "noHistoryDescription": "Anda belum berpartisipasi dalam kuis apapun.",
+      "noMatchingHistory": "Tidak ada riwayat yang cocok",
+      "tryDifferentFilter": "Coba sesuaikan kriteria filter Anda",
+      "filterAll": "Semua Game",
+      "filterHost": "Game Host",
+      "filterPlayer": "Game Pemain",
+      "sortOldest": "Urutkan dari yang terlama",
+      "sortNewest": "Urutkan dari yang terbaru",
+      "showingResults": "Menampilkan",
+      "ofTotal": "dari",
+      "games": "permainan",
+      "host": "Host",
+      "player": "Pemain",
+      "score": "Skor",
+      "viewDetail": "Lihat Detail"
+    },
+    "navigation": {
+      "menu": "Menu",
+      "createQuiz": "Buat Kuis",
+      "joinGame": "Gabung Game",
+      "join": "Gabung",
+      "editProfile": "Edit Profil",
+      "dashboard": "Dashboard",
+      "history": "Riwayat",
+      "myReports": "Laporan Saya",
+      "groups": "Grup",
+      "profile": "Profil",
+      "friends": "Teman",
+      "evaluation": "Evaluasi"
+    },
+    "categories": {
+      "all": "Semua Kategori",
+      "general": "Umum",
+      "science": "Sains",
+      "math": "Matematika",
+      "history": "Sejarah",
+      "geography": "Geografi",
+      "language": "Bahasa",
+      "technology": "Teknologi",
+      "sports": "Olahraga",
+      "entertainment": "Hiburan",
+      "business": "Bisnis"
+    },
+    "languages": {
+      "all": "Semua Bahasa",
+      "indonesia": "Indonesia",
+      "english": "Inggris"
+    }
+  },
+  "join": {
+    "navigation": {
+      "back": "Kembali"
+    },
+    "loading": {
+      "title": "Bergabung ke Game...",
+      "subtitle": "Memproses kode QR yang dipindai",
+      "page": "Memuat halaman bergabung..."
+    },
+    "form": {
+      "title": "Gabung Game",
+      "subtitle": "Masukkan PIN Game untuk bergabung",
+      "gamePinLabel": "PIN Game",
+      "gamePinPlaceholder": "123456",
+      "joinButton": "Gabung Game",
+      "joiningButton": "Bergabung..."
+    },
+    "links": {
+      "noPin": "Tidak punya PIN Game?",
+      "createQuiz": "Buat kuis sendiri",
+      "haveAccount": "Sudah punya akun?",
+      "signIn": "Masuk di sini"
+    },
+    "errors": {
+      "createProfile": "Gagal membuat profil",
+      "invalidPin": "PIN Game tidak valid",
+      "gameFinished": "Game sudah selesai",
+      "gameStarted": "Game sudah dimulai dan tidak mengizinkan pemain baru bergabung",
+      "usernameExists": "Username kamu sudah dipakai di game ini",
+      "joinFailed": "Gagal bergabung ke game",
+      "generalError": "Gagal bergabung ke game. Silakan coba lagi",
+      "detail": "Detail"
+    }
+  },
+  "common": {
+    "loading": "Memuat...",
+    "error": "Error",
+    "success": "Berhasil",
+    "warning": "Peringatan",
+    "info": "Info",
+    "confirm": "Konfirmasi",
+    "yes": "Ya",
+    "no": "Tidak",
+    "ok": "OK",
+    "close": "Tutup",
+    "cancel": "Batal",
+    "loadingDashboard": "Memuat dashboard..."
+  },
+  "gameControl": {
+    "title": "GameforSmart",
+    "gameTimer": "Timer Game",
+    "totalTime": "Total : {{minutes}} menit",
+    "timeLeft": "{{time}}",
+    "endingSoon": "SEGERA BERAKHIR!",
+    "timeRunningOut": "Waktu hampir habis",
+    "gameInProgress": "Game sedang berlangsung",
+    "gameControls": "Kontrol Game",
+    "endGame": "Akhiri Game",
+    "ending": "Mengakhiri...",
+    "totalQuestions": "Soal",
+    "activePlayers": "Pemain",
+    "timeElapsed": "Waktu Berlalu",
+    "players": "pemain",
+    "playerProgress": "Pemain",
+    "noPlayerData": "Belum ada data pemain",
+    "progress": "Progres",
+    "questions": "Terjawab",
+    "gameNotFound": "Game tidak ditemukan",
+    "backToDashboard": "Kembali ke Dashboard",
+    "redirecting": "Mengarahkan ke game...",
+    "loadingGameControl": "Memuat kontrol game...",
+    "gameEnded": "Game telah berakhir!",
+    "failedToEndGame": "Gagal mengakhiri game",
+    "failedToLoadData": "Gagal memuat data game",
+    "minutes": "m"
+  },
+  "editQuiz": {
+    "title": "Edit Kuis",
+    "subtitle": "Perbarui kuis interaktif Anda",
+    "back": "Kembali",
+    "saveChanges": "Simpan",
+    "saving": "Menyimpan...",
+    "tabs": {
+      "quizInfo": "Informasi Kuis",
+      "quizInfoDesc": "Detail dasar kuis",
+      "questions": "Pertanyaan",
+      "questionsDesc": "{{count}} pertanyaan"
+    },
+    "preview": {
+      "title": "Pratinjau Kuis",
+      "subtitle": "Ringkasan kuis Anda",
+      "titleField": "Judul",
+      "notSet": "Judul belum diatur",
+      "category": "Kategori",
+      "language": "Bahasa",
+      "status": "Status",
+      "public": "Publik",
+      "private": "Pribadi",
+      "questions": "Pertanyaan",
+      "visibility": "Visibilitas",
+      "questionsPreview": "Pratinjau Pertanyaan",
+      "noQuestionsPreview": "Tidak ada pertanyaan untuk dipratinjau"
+    },
+    "navigator": {
+      "title": "Navigator Pertanyaan",
+      "subtitle": "Klik untuk melompat ke pertanyaan",
+      "progress": "Progres"
+    },
+    "info": {
+      "title": "Informasi Kuis",
+      "subtitle": "Update detail dasar untuk kuis Anda",
+      "quizTitle": "Judul Kuis",
+      "required": "*",
+      "titlePlaceholder": "Masukkan judul kuis yang menarik...",
+      "description": "Deskripsi",
+      "descriptionPlaceholder": "Deskripsikan kuis ini untuk membantu pemain memahami topiknya...",
+      "quizImage": "Gambar Kuis (Opsional)",
+      "imageNote": "Unggah gambar untuk mempercantik tampilan kuis Anda. Gambar akan ditampilkan di dashboard dan saat bermain.",
+      "category": "Kategori",
+      "categorySelect": "Pilih kategori",
+      "language": "Bahasa",
+      "languageSelect": "Pilih bahasa",
+      "visibility": {
+        "public": "Kuis Publik",
+        "private": "Kuis Pribadi",
+        "publicDesc": "Kuis dapat dilihat dan dimainkan oleh semua pengguna",
+        "privateDesc": "Hanya Anda yang dapat melihat dan menghost kuis ini"
+      }
+    },
+    "questions": {
+      "title": "Pertanyaan Kuis",
+      "subtitle": "Edit dan kelola pertanyaan kuis Anda",
+      "addQuestion": "Pertanyaan",
+      "noQuestions": "Belum Ada Pertanyaan",
+      "noQuestionsDesc": "Mulai edit kuis Anda dengan menambahkan pertanyaan secara manual",
+      "addManualQuestion": "Tambah Pertanyaan Manual",
+      "questionNumber": "Pertanyaan {{number}}",
+      "timePoints": "{{time}}d • {{points}} poin",
+      "questionText": "Teks Pertanyaan",
+      "questionTextPlaceholder": "Masukkan pertanyaan yang menarik dan jelas...",
+      "questionImage": "Gambar Pertanyaan",
+      "uploadImageSoon": "Unggah gambar (segera hadir)",
+      "timeSeconds": "Waktu (detik)",
+      "points": "Poin",
+      "answerChoices": "Pilihan Jawaban ({{count}})",
+      "add": "Tambah",
+      "correct": "Benar",
+      "answerPlaceholder": "Jawaban {{letter}}",
+      "backToInfo": "Kembali ke Info",
+      "saveQuiz": "Simpan Kuis",
+      "previous": "Sebelumnya",
+      "next": "Selanjutnya",
+      "questionCounter": "{{current}} dari {{total}}"
+    },
+    "confirmSave": {
+      "title": "Konfirmasi Simpan Kuis",
+      "description": "Pastikan informasi kuis sudah benar sebelum menyimpan.",
+      "summary": "Ringkasan Kuis",
+      "titleField": "Judul:",
+      "descriptionField": "Deskripsi:",
+      "questionsField": "Pertanyaan:",
+      "categoryField": "Kategori:",
+      "languageField": "Bahasa:",
+      "statusField": "Status:",
+      "noDescription": "Tidak ada deskripsi",
+      "questionsCount": "{{count}} pertanyaan",
+      "warningTitle": "Peringatan!",
+      "titleNotSet": "• Judul kuis belum diatur",
+      "noQuestionsAdded": "• Belum ada pertanyaan yang ditambahkan",
+      "cancel": "Batal",
+      "yesSave": "Ya, Simpan Kuis"
+    },
+    "deleteQuestion": {
+      "title": "Hapus Pertanyaan",
+      "description": "Apakah Anda yakin ingin menghapus pertanyaan ini? Tindakan ini tidak dapat dibatalkan.",
+      "dontAsk": "Jangan tanya lagi",
+      "cancel": "Batal",
+      "delete": "Hapus"
+    },
+    "deleteAnswer": {
+      "title": "Hapus Jawaban",
+      "description": "Apakah Anda yakin ingin menghapus jawaban ini? Tindakan ini tidak dapat dibatalkan.",
+      "dontAsk": "Jangan tanya lagi",
+      "cancel": "Batal",
+      "delete": "Hapus"
+    },
+    "messages": {
+      "saved": "Kuis berhasil disimpan",
+      "saveFailed": "Gagal menyimpan kuis. Silakan coba lagi.",
+      "quizNotFound": "Kuis tidak ditemukan",
+      "noAccess": "Kuis yang Anda cari tidak ada atau Anda tidak memiliki akses.",
+      "loadingAuth": "Memuat autentikasi...",
+      "loadingQuiz": "Memuat kuis...",
+      "templateDownloaded": "Template Excel berhasil diunduh",
+      "templateDownloadFailed": "Gagal mengunduh template",
+      "questionsExported": "Berhasil mengekspor {{count}} pertanyaan ke Excel",
+      "failedExportQuestions": "Gagal mengekspor pertanyaan ke Excel",
+      "exportedQuiz": "Kuis yang Diekspor"
+    },
+    "buttons": {
+      "template": "Template"
+    }
+  },
+  "createQuiz": {
+    "title": "Buat Kuis Baru",
+    "subtitle": "Ikuti langkah-langkah untuk membuat kuis yang menarik",
+    "backToDashboard": "Kembali",
+    "wizard": {
+      "steps": {
+        "info": {
+          "title": "Informasi Kuis",
+          "description": "Detail dasar kuis"
+        },
+        "generate": {
+          "title": "Generate AI",
+          "description": "Buat pertanyaan dengan AI"
+        },
+        "questions": {
+          "title": "Edit Pertanyaan",
+          "description": "Review dan edit pertanyaan"
+        },
+        "preview": {
+          "title": "Preview & Simpan",
+          "description": "Review akhir dan simpan"
+        }
+      }
+    },
+    "excel": {
+      "downloadTemplate": "Template",
+      "downloadTemplateTitle": "Unduh template Excel untuk import pertanyaan",
+      "import": "Import",
+      "importTitle": "Import pertanyaan dari file Excel",
+      "importing": "Mengimport...",
+      "e`xport": "Export",
+      "exportTitle": "Export {{count}} pertanyaan ke file Excel"
+    },
+    "tabs": {
+      "info": "Informasi Kuis",
+      "infoSubtitle": "Informasi dasar kuis",
+      "generate": "Generate AI",
+      "generateSubtitle": "Buat dengan AI",
+      "questions": "Pertanyaan",
+      "questionsSubtitle": "{{count}} pertanyaan {{status}}"
+    },
+    "info": {
+      "title": "Informasi Kuis",
+      "subtitle": "Setup detail dasar untuk kuis Anda",
+      "quizTitle": "Judul Kuis",
+      "quizTitlePlaceholder": "Masukkan judul untuk kuis Anda...",
+      "required": "*",
+      "description": "Deskripsi",
+      "descriptionPlaceholder": "Jelaskan kuis Anda untuk membantu pemain memahami topiknya...",
+      "image": "Gambar Kuis (Opsional)",
+      "imageDescription": "Upload gambar untuk membuat kuis Anda terlihat lebih menarik. Gambar akan ditampilkan di dashboard dan saat bermain.",
+      "category": "Kategori",
+      "categoryPlaceholder": "Pilih kategori",
+      "language": "Bahasa",
+      "languagePlaceholder": "Pilih bahasa",
+      "visibility": {
+        "public": "Kuis Publik",
+        "private": "Kuis Privat",
+        "publicDescription": "Kuis dapat dilihat dan dimainkan oleh semua pengguna",
+        "privateDescription": "Hanya Anda yang dapat melihat dan menghost kuis ini"
+      },
+      "actions": {
+        "cancel": "Batal",
+        "nextToGenerate": "Lanjut ke Generate AI"
+      }
+    },
+    "generate": {
+      "title": "Generate dengan AI",
+      "subtitle": "Buat pertanyaan kuis menggunakan AI",
+      "prompt": "Jelaskan Kuis yang ingin Anda buat",
+      "promptPlaceholder": "Contoh: Buat kuis tentang sejarah Indonesia dengan 10 pertanyaan pilihan ganda, fokus pada peristiwa penting...",
+      "settings": {
+        "title": "Pengaturan AI",
+        "generateMetadata": "Isi Otomatis Metadata",
+        "generateMetadataDescription": "akan membuat judul, deskripsi, dan memilih kategori",
+        "questionCount": "Jumlah Pertanyaan",
+        "randomizeAnswers": "Acak Jawaban",
+        "randomizeAnswersDescription": "Jawaban benar akan diacak posisinya",
+        "aiModel": "Model AI"
+      },
+      "actions": {
+        "generate": "Generate dengan AI",
+        "generating": {
+          "thinking": "AI sedang berpikir...",
+          "analyzing": "Menganalisis topik...",
+          "creating": "Membuat pertanyaan...",
+          "almostDone": "Hampir selesai..."
+        },
+        "back": "Kembali",
+        "questions": "Pertanyaan ({{count}})"
+      },
+      "method": {
+        "title": "Pilih Metode",
+        "subtitle": "Bagaimana Anda ingin membuat kuis?",
+        "ai": {
+          "title": "Generate AI",
+          "description": "Jelaskan topik kuis Anda dan biarkan AI membuat pertanyaan secara otomatis",
+          "badges": {
+            "fast": "Cepat",
+            "smart": "Pintar",
+            "recommended": "Direkomendasikan"
+          }
+        },
+        "excel": {
+          "title": "Import dari Excel",
+          "description": "Unggah file Excel dengan pertanyaan dan jawaban yang sudah disiapkan",
+          "badges": {
+            "bulk": "Massal",
+            "organized": "Terorganisir"
+          }
+        },
+        "manual": {
+          "title": "Buat Manual",
+          "description": "Bangun kuis Anda dari awal dengan kontrol penuh atas setiap detail",
+          "badges": {
+            "custom": "Kustom",
+            "flexible": "Fleksibel"
+          }
+        }
+      },
+      "prompts": {
+        "aiGeneration": "Tulis prompt untuk membuat quiz dengan AI",
+        "aiPromptPlaceholder": "Contoh: Buat kuis sejarah Indonesia tentang peristiwa tertentu."
+      },
+      "buttons": {
+        "downloadTemplate": "Unduh Template",
+        "exportQuestions": "Export Pertanyaan",
+        "template": "Template"
+      },
+      "editor": {
+        "questionNavigator": "Navigator Pertanyaan",
+        "addQuestion": "Pertanyaan",
+        "noQuestionsYet": "Belum ada pertanyaan",
+        "noQuestionsDescription": "Pertanyaan Anda akan muncul di sini",
+        "addFirstQuestion": "Tambah Pertanyaan Pertama",
+        "reviewEditQuestions": "Edit Pertanyaan",
+        "reviewImportedQuestions": "Edit Pertanyaan",
+        "createQuestions": "Buat Pertanyaan",
+        "currentQuestion": "Saat Ini",
+        "answeredQuestion": "Lengkap",
+        "unansweredQuestion": "Belum Lengkap",
+        "progress": "Progress",
+        "questionCounter": "{{current}} dari {{total}}",
+        "previous": "Sebelumnya",
+        "next": "Selanjutnya",
+        "questionPlaceholder": "Masukkan pertanyaan...",
+        "questionLabel": "Pertanyaan",
+        "answersLabel": "Jawaban",
+        "correctLabel": "Benar",
+        "addImageButton": "Tambah Gambar",
+        "pointsLabel": "Poin:",
+        "autoFillInfo": "Isi informasi secara otomatis",
+        "questionsLabel": "pertanyaan",
+        "soalLabel": "soal",
+        "createNewQuiz": "Buat Kuis Baru",
+        "manualDescription": "Mulai dengan menambahkan pertanyaan pertama atau gunakan AI helper"
+      },
+      "wizard": {
+        "selectMethod": "Pilih Metode",
+        "methodDescription": "Bagaimana Anda ingin membuat kuis?",
+        "quizDetails": "Detail Kuis",
+        "basicQuizDetails": "Detail dasar kuis",
+        "generateWithAI": "Generate dengan AI",
+        "generateQuestionsAI": "Generate pertanyaan dengan AI",
+        "importFromExcel": "Import dari Excel",
+        "importFromExcelFile": "Import dari file Excel",
+        "editQuiz": "Edit Kuis",
+        "reviewEditQuestions": "edit pertanyaan",
+        "previewSave": "Preview & Simpan",
+        "finalReviewSave": "Review akhir dan simpan",
+        "reviewAIQuestions": "edit pertanyaan AI yang dibuat",
+        "reviewImportedQuestions": "edit pertanyaan yang diimport",
+        "buildManually": "Buat pertanyaan Anda secara manual"
+      },
+      "labels": {
+        "visibility": "Visibilitas",
+        "category": "Kategori",
+        "language": "Bahasa",
+        "public": "Publik",
+        "private": "Privat"
+      },
+      "messages": {
+        "questionsGenerated": "{{count}} pertanyaan berhasil dibuat",
+        "errorGenerating": "Gagal membuat pertanyaan",
+        "loginRequired": "Anda harus login untuk membuat kuis",
+        "addOneQuestion": "Silakan tambahkan minimal satu pertanyaan",
+        "quizCreatedSuccess": "Kuis berhasil dibuat",
+        "failedCreateQuiz": "Gagal membuat kuis",
+        "questionsImported": "Berhasil import {{count}} pertanyaan dari Excel",
+        "failedImportExcel": "Gagal import file Excel. Silakan periksa formatnya.",
+        "templateDownloaded": "Template Excel berhasil diunduh",
+        "failedDownloadTemplate": "Gagal mengunduh template",
+        "questionsExported": "Berhasil export {{count}} pertanyaan ke Excel",
+        "failedExportQuestions": "Gagal export pertanyaan ke Excel",
+        "aiGeneratedQuiz": "Kuis Generated AI",
+        "aiGeneratedDescription": "Kuis dibuat dengan bantuan AI",
+        "importedQuiz": "Kuis Import",
+        "importedDescription": "Kuis diimport dari file Excel",
+        "exportedQuiz": "Kuis Export"
+      },
+      "preview": {
+        "title": "Preview & Simpan",
+        "questionsPreview": "Preview Pertanyaan",
+        "noQuestionsPreview": "Belum ada pertanyaan untuk di-preview"
+      }
+    },
+    "questions": {
+      "title": "Pertanyaan",
+      "subtitle": "{{count}} pertanyaan",
+      "noQuestions": "Belum ada pertanyaan",
+      "addQuestion": "Tambah Pertanyaan",
+      "emptyState": {
+        "title": "Belum Ada Pertanyaan",
+        "description": "Kuis harus memiliki minimal <strong>5 pertanyaan</strong> untuk bisa disimpan. Mulai dengan menambah pertanyaan secara manual atau gunakan AI untuk generate otomatis.",
+        "addManually": "Tambah Pertanyaan Manual",
+        "generateAI": "Generate dengan AI"
+      },
+      "question": {
+        "title": "Pertanyaan {{number}}",
+        "timePoints": "{{time}}d • {{points}} poin",
+        "minimum": "{{current}}/5 minimum",
+        "text": "Teks Pertanyaan",
+        "textPlaceholder": "Masukkan pertanyaan yang menarik dan jelas...",
+        "image": "Gambar Pertanyaan",
+        "uploadImage": "Upload Gambar",
+        "uploading": "Mengupload...",
+        "time": "Waktu (detik)",
+        "points": "Poin"
+      },
+      "answers": {
+        "title": "Opsi Jawaban ({{count}})",
+        "add": "Tambah",
+        "correct": "Benar",
+        "answerPlaceholder": "Jawaban {{letter}}",
+        "imageOptional": "Gambar (opsional)"
+      },
+      "navigation": {
+        "back": "Kembali",
+        "questionCounter": "{{current}} dari {{total}}",
+        "createQuiz": "Buat Kuis {{status}}"
+      }
+    },
+    "preview": {
+      "title": "Preview Kuis",
+      "subtitle": "Ringkasan kuis",
+      "titleLabel": "Judul",
+      "titleNotFilled": "Judul belum diisi",
+      "category": "Kategori",
+      "language": "Bahasa",
+      "public": "Publik",
+      "private": "Privat",
+      "questionsCount": "{{count}} pertanyaan {{status}}",
+      "questionsMin": "(min: 5)"
+    },
+    "navigator": {
+      "title": "Navigator Pertanyaan",
+      "subtitle": "Klik untuk langsung ke pertanyaan",
+      "progress": "Progress"
+    },
+    "confirmation": {
+      "title": "Konfirmasi Buat Kuis Baru",
+      "description": "Tinjau detail kuis Anda sebelum menyimpan. Pastikan semua informasi sudah benar dan lengkap.",
+      "quizInfo": "Informasi Kuis",
+      "questionStatus": "Status Pertanyaan",
+      "clickToEdit": "Klik nomor untuk edit langsung",
+      "fix": "Perbaiki",
+      "needToFill": "Perlu Diisi:",
+      "fillTitle": "Isi judul",
+      "addQuestions": "Tambahkan minimal 5 pertanyaan",
+      "addMoreQuestions": "Tambahkan {{count}} pertanyaan lagi",
+      "fillIncompleteQuestions": "Isi {{count}} pertanyaan yang belum valid",
+      "actions": {
+        "close": "Tutup",
+        "confirm": "Konfirmasi",
+        "notReady": "Kuis Belum Siap"
+      }
+    },
+    "deleteConfirmation": {
+      "title": "Hapus Pertanyaan",
+      "description": "Apakah Anda yakin ingin menghapus pertanyaan ini? Tindakan ini tidak dapat dibatalkan.",
+      "skipConfirmation": "Jangan tanya lagi",
+      "cancel": "Batal",
+      "delete": "Hapus"
+    },
+    "exitConfirmation": {
+      "title": "Keluar dari Pembuatan Kuis?",
+      "description": "Anda memiliki pertanyaan dan progress yang belum disimpan. Apakah Anda ingin keluar dan kehilangan semua pekerjaan Anda?",
+      "keepWorking": "Lanjut Bekerja",
+      "yesLeave": "Ya, Keluar",
+      "clearDraft": "Hapus draft tersimpan",
+      "clearDraftDescription": "Ini akan menghapus progress tersimpan Anda dari penyimpanan lokal",
+      "currentProgress": "Progress Saat Ini:",
+      "titleLabel": "Judul:",
+      "questionsCreated": "pertanyaan dibuat",
+      "draftSaved": "Draft tersimpan di penyimpanan lokal"
+    },
+    "validation": {
+      "title": "Kuis Belum Lengkap",
+      "description": "Berikut adalah daftar bagian yang perlu dilengkapi sebelum kuis dapat dibuat:"
+    },
+    "messages": {
+      "draftLoaded": "Draft Dimuat",
+      "draftLoadedDescription": "Draft kuis berhasil dimuat dari penyimpanan lokal",
+      "templateDownloaded": "Template Excel berhasil diunduh: {{fileName}}",
+      "templateDownloadFailed": "Gagal Mengunduh Template",
+      "importSuccess": "{{count}} pertanyaan berhasil diimport dari Excel",
+      "importFailed": "Gagal Import Excel",
+      "exportSuccess": "Pertanyaan berhasil diexport ke file: {{fileName}}",
+      "exportFailed": "Gagal Export Excel",
+      "noQuestionsToExport": "Tidak ada pertanyaan untuk diexport. Buat pertanyaan terlebih dahulu.",
+      "quizIncomplete": "Kuis harus memiliki minimal 5 pertanyaan untuk bisa disimpan",
+      "questionIncomplete": "Pertanyaan {{number}} belum lengkap: {{issues}}",
+      "questionIssues": {
+        "emptyText": "teks pertanyaan kosong",
+        "emptyAnswers": "beberapa jawaban kosong",
+        "noCorrectAnswer": "tidak ada jawaban benar yang dipilih"
+      },
+      "createdSuccessfully": "Kuis berhasil dibuat",
+      "createFailed": "Gagal membuat kuis: {{error}}",
+      "aiGenerateSuccess": "{{count}} pertanyaan telah berhasil di-generate",
+      "aiGenerateFailed": "Gagal Generate Kuis",
+      "aiApiKeyError": "API key Gemini tidak dikonfigurasi dengan benar. Silakan hubungi administrator.",
+      "aiQuotaError": "Kuota API telah habis. Silakan coba lagi nanti.",
+      "aiTokenExhausted": "Token AI sudah habis. Silakan coba lagi nanti atau gunakan model yang lebih ringan.",
+      "aiTokenLimitExceeded": "Permintaan terlalu besar untuk model yang dipilih. Silakan kurangi jumlah pertanyaan atau gunakan model dengan kapasitas lebih tinggi.",
+      "aiInvalidResponse": "AI tidak menghasilkan pertanyaan yang valid. Silakan coba dengan prompt yang berbeda.",
+      "aiNetworkError": "Gagal memproses respon dari server. Silakan periksa koneksi internet Anda.",
+      "aiSetupHelp": "Periksa dokumentasi di docs/gemini-api-setup.md untuk cara setup API key Gemini"
+    }
+  },
+  "results": {
+    "loading": "Memuat hasil...",
+    "error": "Terjadi Kesalahan",
+    "back": "Kembali",
+    "resultsNotFound": "Hasil Tidak Ditemukan",
+    "gameSessionInvalid": "Sesi game tidak valid atau telah berakhir.",
+    "titleQuiz": "Judul Kuis",
+    "statistics": "Statistik",
+    "restart": "Restart",
+    "export": "Export",
+    "dashboard": "Dashboard",
+    "viewAnswerDetails": "Detail",
+    "share": "Bagikan",
+    "playAgain": "Main Lagi",
+    "winnersPodium": "JUARA",
+    "first": "Pertama",
+    "second": "Kedua",
+    "third": "Ketiga",
+    "leaderboard": "Papan Peringkat",
+    "players": "Pemain",
+    "average": "Rata-rata",
+    "s": "d",
+    "from": "dari",
+    "questions": "soal",
+    "joinedAt": "Bergabung",
+    "points": "poin",
+    "gameSummary": "Ringkasan Game",
+    "totalPlayers": "Total Pemain",
+    "totalQuestions": "Total Soal",
+    "highestScore": "Skor Tertinggi",
+    "duration": "Durasi (menit)",
+    "yourResults": "Hasil Anda",
+    "congratulations": "Selamat telah menyelesaikan game!",
+    "rank": "Peringkat",
+    "totalPoints": "Total Poin",
+    "correct": "Benar",
+    "averageTime": "Rata-rata Waktu",
+    "fastest": "Tercepat",
+    "allAnswers": "Semua Jawaban",
+    "shareMessage": "🎉 Saya mendapat peringkat #{{rank}} dari {{total}} pemain dengan {{points}} poin di GameforSmart!",
+    "resultsCopied": "Hasil berhasil disalin ke clipboard!",
+    "answerDetails": {
+      "title": "Detail Jawaban Anda",
+      "loadingTitle": "Memuat Detail Jawaban",
+      "loadingSubtitle": "Menganalisis hasil jawaban Anda...",
+      "dataNotFound": "Data Tidak Ditemukan",
+      "dataNotFoundDesc": "Detail jawaban tidak dapat dimuat.",
+      "backToResults": "Kembali ke Hasil",
+      "questionsAnswered": "Soal Dijawab",
+      "totalTime": "Total Waktu",
+      "averageTime": "Rata-rata Waktu",
+      "dataNotAvailable": "Data tidak tersedia",
+      "answerDetailsPerQuestion": "Detail Jawaban Per Soal",
+      "yourAnswerIsCorrect": "Jawaban Anda Benar",
+      "theCorrectAnswer": "Jawaban Yang Benar",
+      "yourAnswer": "Jawaban Anda",
+      "correctAnswer": "Jawaban Benar",
+      "yourCorrectAnswer": "Jawaban Benar Anda",
+      "notAnswered": "Tidak dijawab",
+      "question": "Soal",
+      "timeUnits": {
+        "hour": "j",
+        "minute": "m",
+        "second": "d"
+      }
+    },
+    "questionStats": {
+      "title": "Statistik Soal",
+      "loadingTitle": "Memuat Statistik Soal",
+      "loadingSubtitle": "Menganalisis data jawaban peserta...",
+      "accessDenied": "Akses Ditolak",
+      "accessDeniedDesc": "Hanya host yang dapat melihat statistik soal.",
+      "totalQuestions": "Total Soal",
+      "totalAnswers": "Total Jawaban",
+      "correctAnswers": "Jawaban Benar",
+      "questionStatisticsDetails": "Detail Statistik Soal",
+      "question": "Soal",
+      "correctAnswer": "Jawaban Benar:",
+      "accuracyLevel": "Tingkat Akurasi",
+      "correct": "benar",
+      "incorrect": "salah",
+      "noAnswersYet": "Belum ada jawaban untuk soal ini"
+    }
+  },
+  "history": {
+    "title": "Riwayat Game",
+    "backToDashboard": "Dashboard",
+    "loadingHistory": "Memuat riwayat permainan...",
+    "historyNotFound": "Riwayat tidak ditemukan",
+    "pleaseLoginFirst": "Silakan login terlebih dahulu",
+    "login": "Masuk",
+    "stats": {
+      "totalGames": "Total Permainan",
+      "averageScore": "Skor Rata-rata",
+      "totalHosting": "Total Hosting",
+      "hostLabel": "Host",
+      "playerLabel": "Player",
+      "fromMultiplayerGames": "Dari permainan sebagai player",
+      "hostedGames": "Game yang di-host"
+    },
+    "listTitle": "Daftar Riwayat",
+    "totalFound": "Total {{count}} permainan ditemukan",
+    "search": {
+      "placeholder": "Cari berdasarkan judul atau pembuat...",
+      "sortOldestFirst": "Terlama dulu",
+      "sortNewestFirst": "Terbaru dulu"
+    },
+    "tabs": {
+      "all": "Semua",
+      "host": "Host",
+      "player": "Player"
+    },
+    "emptyStates": {
+      "noHistory": "Belum ada riwayat permainan",
+      "noHistoryDesc": "Mainkan beberapa kuis untuk melihat riwayat di sini!",
+      "exploreQuizzes": "Jelajahi Kuis",
+      "noHostHistory": "Belum ada riwayat hosting",
+      "noHostHistoryDesc": "Host beberapa kuis untuk melihat riwayat di sini!",
+      "hostQuiz": "Host Kuis",
+      "noPlayerHistory": "Belum ada riwayat sebagai player",
+      "noPlayerHistoryDesc": "Ikuti beberapa kuis untuk melihat riwayat di sini!",
+      "joinGame": "Gabung Game",
+      "noMatchingHistory": "Tidak ada riwayat yang cocok",
+      "noMatchingHostHistory": "Tidak ada riwayat hosting yang cocok",
+      "noMatchingPlayerHistory": "Tidak ada riwayat player yang cocok",
+      "tryDifferentKeyword": "Coba kata kunci lain"
+    },
+    "gameCard": {
+      "score": "Skor",
+      "host": "Host",
+      "player": "Player",
+      "viewDetail": "Lihat Detail"
+    }
+  },
+  "map": {
+    "title": "Peta Pengguna Global",
+    "subtitle": "Lihat sebaran pengguna GameforSmart di seluruh dunia",
+    "backToDashboard": "Dashboard",
+    "search": {
+      "placeholder": "Cari berdasarkan nama atau lokasi...",
+      "filterCountry": "Filter Negara"
+    },
+    "countries": {
+      "all": "🌍 Semua",
+      "indonesia": "🇮🇩 Indonesia",
+      "unitedStates": "🇺🇸 Amerika Serikat",
+      "unitedKingdom": "🇬🇧 Inggris",
+      "canada": "🇨🇦 Kanada",
+      "australia": "🇦🇺 Australia",
+      "germany": "🇩🇪 Jerman",
+      "france": "🇫🇷 Prancis",
+      "japan": "🇯🇵 Jepang",
+      "southKorea": "🇰🇷 Korea Selatan"
+    }
+  },
+  "hostSettings": {
+    "header": {
+      "title": "Pengaturan Host",
+      "subtitle": "Konfigurasi pengaturan Permainan untuk kuis"
+    },
+    "form": {
+      "title": "Pengaturan Permainan",
+      "timeLimit": "Batas Waktu Total",
+      "minutes": "Menit",
+      "hours": "Jam",
+      "numberOfQuestions": "Jumlah Pertanyaan",
+      "numQuestions": "{{count}} pertanyaan",
+      "allQuestionsCount": "Semua pertanyaan ({{count}})",
+      "gameEndMode": "Mode Akhir Permainan",
+      "firstToFinish": "Yang Pertama Selesai",
+      "firstToFinishDesc": "Permainan berakhir ketika satu pemain selesai",
+      "waitForTimer": "Tunggu Timer",
+      "waitForTimerDesc": "Semua pemain menunggu sampai waktu habis",
+      "allowJoinAfterStart": "Izinkan Bergabung Setelah Permainan Dimulai",
+      "allowJoinTitle": "Izinkan pemain bergabung setelah game dimulai",
+      "allowJoinDesc": "Jika diaktifkan, pemain masih bisa bergabung menggunakan PIN meskipun game sudah berjalan"
+    },
+    "actions": {
+      "cancel": "Batal",
+      "continue": "Lanjutkan",
+      "saving": "Menyimpan...",
+      "backToDashboard": "Kembali ke Dashboard"
+    },
+    "loading": {
+      "message": "Memuat pengaturan..."
+    },
+    "errors": {
+      "quizNotFound": "Kuis tidak ditemukan",
+      "loadingData": "Terjadi kesalahan saat memuat data",
+      "incompleteData": "Data tidak lengkap",
+      "invalidTime": "Waktu harus minimal 1",
+      "saveFailedMessage": "Gagal menyimpan: {{message}}",
+      "databaseError": "Error database: {{code}}",
+      "errorDetails": "Error: {{details}}",
+      "unrecognizedError": "Terjadi error yang tidak dikenal",
+      "saveFailed": "Gagal menyimpan pengaturan",
+      "genericSaveError": "Terjadi kesalahan saat menyimpan. Silakan coba lagi."
+    },
+    "success": {
+      "settingsSaved": "Pengaturan berhasil disimpan"
+    }
+  },
+  "host": {
+    "navigation": {
+      "backToSettings": "Pengaturan"
+    },
+    "quiz": {
+      "questions": "Pertanyaan",
+      "players": "Pemain",
+      "time": "Menit",
+      "maker": "Pembuat",
+      "host": "Host",
+      "public": "Publik",
+      "private": "Privat",
+      "yourQuiz": "Kuis Anda"
+    },
+    "buttons": {
+      "startGame": "Mulai Game",
+      "starting": "Memulai...",
+      "joinAsPlayer": "Gabung Sebagai Pemain"
+    },
+    "countdown": {
+      "startingIn": "Dimulai dalam {{seconds}} detik...",
+      "getReady": "Bersiap-siap!"
+    },
+    "players": {
+      "title": "Pemain ({{count}})",
+      "subtitle": "Daftar pemain yang telah bergabung",
+      "waiting": "Menunggu pemain...",
+      "sharePin": "Bagikan PIN Game untuk mengundang pemain"
+    },
+    "gamePin": {
+      "title": "PIN Game",
+      "subtitle": "Bagikan dengan pemain",
+      "scanQR": "Pindai Kode QR"
+    },
+    "errors": {
+      "quizNotFound": "Kuis tidak ditemukan",
+      "noPermission": "Anda tidak memiliki izin untuk meng-host kuis ini",
+      "noQuestions": "Kuis ini belum memiliki pertanyaan",
+      "loadSession": "Terjadi kesalahan saat memuat sesi",
+      "setupRequired": "Silakan atur pengaturan game terlebih dahulu",
+      "copyLink": "Gagal menyalin link",
+      "kickPlayer": "Gagal mengeluarkan pemain",
+      "kickPlayerGeneral": "Terjadi kesalahan saat mengeluarkan pemain",
+      "endSession": "Gagal mengakhiri sesi",
+      "saveSettings": "Gagal menyimpan pengaturan"
+    },
+    "success": {
+      "linkCopied": "Link berhasil disalin!",
+      "playerKicked": "{{nickname}} berhasil dikeluarkan dari sesi",
+      "sessionEnded": "Sesi berhasil diakhiri",
+      "settingsSaved": "Pengaturan berhasil disimpan"
+    },
+    "dialogs": {
+      "kickPlayer": {
+        "title": "Keluarkan Pemain",
+        "description": "Apakah Anda yakin ingin mengeluarkan {{nickname}} dari sesi ini?"
+      },
+      "cancel": "Batal",
+      "kick": "Keluarkan",
+      "save": "Simpan"
+    },
+    "settings": {
+      "title": "Pengaturan Game",
+      "description": "Konfigurasi pengaturan game sesuai preferensi Anda",
+      "gameTime": "Waktu Game",
+      "timePlaceholder": "Masukkan waktu dalam {{unit}}",
+      "minutes": "Menit",
+      "hours": "Jam",
+      "numberOfQuestions": "Jumlah Pertanyaan",
+      "selectQuestions": "Pilih jumlah pertanyaan",
+      "allQuestions": "Semua pertanyaan",
+      "numQuestions": "{{count}} pertanyaan",
+      "allQuestionsCount": "Semua pertanyaan ({{count}})",
+      "gameEndMode": "Mode Akhir Game",
+      "firstToFinish": "Yang Pertama Selesai",
+      "firstToFinishDesc": "Game berakhir ketika satu pemain selesai",
+      "waitForTimer": "Tunggu Timer",
+      "waitForTimerDesc": "Semua pemain menunggu sampai waktu habis",
+      "allowJoinAfterStart": "Izinkan Bergabung Setelah Game Dimulai",
+      "allowJoinTitle": "Izinkan pemain bergabung setelah game dimulai",
+      "allowJoinDesc": "Jika diaktifkan, pemain masih bisa bergabung menggunakan PIN meskipun game sedang berjalan"
+    }
+  },
+  "waitingRoomPlayer": {
+    "header": {
+      "players": "pemain",
+      "status": {
+        "waiting": "Menunggu",
+        "active": "Aktif",
+        "finished": "Selesai"
+      }
+    },
+    "quiz": {
+      "questions": "Pertanyaan",
+      "players": "Pemain",
+      "minutes": "Menit"
+    },
+    "waiting": {
+      "title": "Menunggu Host Memulai Permainan",
+      "gamePin": "PIN Permainan"
+    },
+    "share": {
+      "whatsapp": "WhatsApp",
+      "telegram": "Telegram"
+    },
+    "actions": {
+      "leaveGame": "Keluar Permainan"
+    },
+    "participants": {
+      "title": "Ruang Tunggu",
+      "emptyMessage": "Belum ada pemain yang bergabung",
+      "shareInvite": "Bagikan PIN permainan untuk mengundang teman!",
+      "you": "Anda"
+    },
+    "countdown": {
+      "title": "Dimulai dalam {{seconds}} detik...",
+      "subtitle": "Bersiap untuk bermain! 🎮"
+    },
+    "error": {
+      "title": "Error",
+      "gameNotFound": "Permainan tidak ditemukan",
+      "backToJoin": "Kembali ke Bergabung"
+    },
+    "toast": {
+      "leftRoom": "Anda telah meninggalkan ruangan",
+      "failedToLeave": "Gagal meninggalkan ruangan",
+      "linkCopied": "Link berhasil disalin!",
+      "failedToCopy": "Gagal menyalin link"
+    }
+  },
+  "learnPlay": {
+    "loading": {
+      "authentication": "Memuat autentikasi...",
+      "questions": "Memuat soal..."
+    },
+    "errors": {
+      "sessionNotFound": "Sesi belajar tidak ditemukan",
+      "loadingQuestions": "Gagal memuat soal",
+      "loadingData": "Terjadi kesalahan saat memuat data",
+      "selectingAnswer": "Terjadi kesalahan",
+      "finishingSession": "Gagal menyelesaikan sesi belajar"
+    },
+    "success": {
+      "completed": "Tryout selesai!"
+    },
+    "navigation": {
+      "exit": "Keluar",
+      "title": "Navigasi Soal",
+      "previous": "Sebelumnya",
+      "next": "Selanjutnya",
+      "goToUnanswered": "Ke soal belum dijawab pertama",
+      "nextUnanswered": "Soal belum dijawab selanjutnya",
+      "goToUnansweredShort": "Ke Belum Dijawab"
+    },
+    "header": {
+      "practiceMode": "Mode Latihan",
+      "learnMode": "Mode Belajar",
+      "questions": "Soal"
+    },
+    "question": {
+      "title": "Soal {{number}}",
+      "points": "poin"
+    },
+    "progress": {
+      "question": "Soal {{current}} dari {{total}}",
+      "completed": "{{percent}}% selesai",
+      "answered": "{{answered}} dari {{total}} dijawab"
+    },
+    "sidebar": {
+      "progress": "Progress",
+      "answered": "terjawab",
+      "complete": "selesai",
+      "questions": "Soal",
+      "legend": {
+        "current": "Saat Ini",
+        "answered": "Terjawab",
+        "unanswered": "Belum Terjawab"
+      }
+    },
+    "actions": {
+      "backToDashboard": "Kembali ke Dashboard",
+      "completeQuiz": "Submit"
+    },
+    "dialog": {
+      "completeTitle": "Selesaikan Tryout?",
+      "completeMessage": "Anda telah menjawab {{answered}} dari {{total}} soal. Yakin ingin menyelesaikan Tryout sekarang?",
+      "finish": "Selesai"
+    }
+  },
+  "learnResults": {
+    "loading": {
+      "authentication": "Memuat autentikasi...",
+      "results": "Memuat hasil tryout..."
+    },
+    "error": {
+      "title": "Error",
+      "notFound": "Hasil tidak ditemukan"
+    },
+    "errors": {
+      "createSession": "Gagal membuat sesi baru",
+      "createSessionGeneral": "Terjadi kesalahan saat membuat sesi baru"
+    },
+    "success": {
+      "restartSession": "Memulai tryout dengan soal yang sama",
+      "copied": "Hasil berhasil disalin ke clipboard!"
+    },
+    "header": {
+      "title": "Hasil Tryout"
+    },
+    "actions": {
+      "share": "Bagikan",
+      "restart": "Mulai Lagi",
+      "dashboard": "Dashboard",
+      "backToDashboard": "Kembali ke Dashboard"
+    },
+    "summary": {
+      "title": "Tryout Selesai!",
+      "subtitle": "Berikut adalah hasil pembelajaran Anda"
+    },
+    "stats": {
+      "totalPoints": "Total Poin",
+      "accuracy": "Akurasi",
+      "correct": "Benar",
+      "averageTime": "Waktu Rata-rata"
+    },
+    "progress": {
+      "successRate": "Tingkat Keberhasilan"
+    },
+    "learningSection": {
+      "title": "Ringkasan Pembelajaran",
+      "totalQuestions": "Total Soal Selesai",
+      "correctAnswers": "Jawaban Benar",
+      "wrongAnswers": "Jawaban Salah",
+      "totalTime": "Total Waktu",
+      "averagePerQuestion": "Rata-rata per Soal",
+      "totalPoints": "Total Poin"
+    },
+    "answerSection": {
+      "title": "Ringkasan Jawaban Anda",
+      "subtitle": "Tinjau jawaban Anda untuk setiap soal",
+      "questionLabel": "Soal {{number}}",
+      "yourAnswer": "Jawaban Anda:",
+      "correctAnswer": "Jawaban Benar:",
+      "notAnswered": "Tidak dijawab"
+    },
+    "badges": {
+      "correct": "Benar",
+      "wrong": "Salah",
+      "points": "poin"
+    },
+    "timeUnits": {
+      "minute": "m",
+      "second": "d"
+    }
+  },
+  "learnSettings": {
+    "header": {
+      "title": "Pengaturan Tryout",
+      "subtitle": "Atur pengaturan belajar untuk kuis \"{{title}}\""
+    },
+    "card": {
+      "title": "Pengaturan Mode Belajar",
+      "description": "Mode belajar memungkinkan Anda berlatih mengerjakan kuis secara mandiri."
+    },
+    "form": {
+      "timeLimit": "Batas waktu total (1-60 menit)",
+      "minutes": "menit",
+      "questionLimit": "Jumlah Soal",
+      "allQuestions": "Semua Soal ({{count}} soal)",
+      "questionsCount": "{{count}} Soal"
+    },
+    "info": {
+      "title": "Tentang Mode Tryout",
+      "feature1": "Anda dapat mengerjakan kuis secara mandiri untuk berlatih.",
+      "feature2": "Hasil latihan tidak akan mempengaruhi leaderboard publik.",
+      "feature3": "Anda dapat melihat jawaban yang benar setelah selesai.",
+      "feature4": "Cocok untuk persiapan ujian atau meningkatkan pemahaman"
+    },
+    "actions": {
+      "back": "Kembali",
+      "start": "Mulai",
+      "starting": "Memulai...",
+      "backToDashboard": "Kembali ke Dashboard"
+    },
+    "loading": {
+      "authentication": "Memuat autentikasi...",
+      "settings": "Memuat pengaturan belajar..."
+    },
+    "success": {
+      "sessionCreated": "Sesi belajar berhasil dibuat"
+    },
+    "errors": {
+      "quizNotFound": "Kuis tidak ditemukan",
+      "loadingError": "Terjadi kesalahan saat memuat data",
+      "incompleteData": "Data tidak lengkap",
+      "invalidTime": "Waktu harus antara 1-60 menit",
+      "saveFailed": "Gagal menyimpan",
+      "databaseError": "Kesalahan database",
+      "errorDetails": "Error",
+      "unknownError": "Terjadi kesalahan yang tidak dikenali",
+      "saveSettings": "Gagal menyimpan pengaturan"
+    }
+  },
+  "playActive": {
+    "header": {
+      "liveSession": "Sesi Kuis Langsung",
+      "gameMode": {
+        "firstFinish": "Selesai Pertama",
+        "timedMode": "Mode Waktu"
+      },
+      "players": "Pemain"
+    },
+    "stats": {
+      "currentScore": "Skor Saat Ini",
+      "yourRank": "Peringkat Anda",
+      "answered": "Dijawab",
+      "doubtful": "Ragu-ragu"
+    },
+    "question": {
+      "title": "Soal {{number}}",
+      "points": "poin",
+      "flag": "Tandai",
+      "removeFlag": "Hapus Tanda"
+    },
+    "sidebar": {
+      "progress": "Kemajuan",
+      "answered": "dijawab",
+      "complete": "selesai",
+      "questions": "Soal",
+      "pagination": {
+        "page": "Halaman"
+      },
+      "legend": {
+        "current": "Sekarang",
+        "answered": "Dijawab",
+        "flagged": "Ditandai",
+        "unanswered": "Belum Dijawab"
+      }
+    },
+    "navigation": {
+      "previous": "Sebelumnya",
+      "next": "Selanjutnya",
+      "completeQuiz": "Submit",
+      "progressText": "{{answered}} dari {{total}}"
+    },
+    "dialog": {
+      "title": "Siap Mengumpulkan Kuis?",
+      "description": "Kamu akan mengumpulkan jawaban kuis.",
+      "firstFinishWarning": "Mode First Finish: Submit akan langsung mengakhiri game untuk SEMUA pemain!",
+      "flaggedQuestions": "Anda memiliki {{count}} soal yang ditandai.",
+      "unansweredQuestions": "Anda belum menjawab {{count}} soal.",
+      "warningMessage": "Setelah dikumpulkan, kamu tidak dapat mengubah jawaban.",
+      "reviewAnswers": "Batal",
+      "submitQuiz": "Submit"
+    },
+    "loading": {
+      "title": "Memuat Permainan",
+      "subtitle": "Menyiapkan soal untuk Anda..."
+    },
+    "error": {
+      "gameNotFound": "Permainan Tidak Ditemukan",
+      "gameNotAvailable": "Sesi permainan yang Anda cari tidak tersedia atau telah berakhir.",
+      "backToJoin": "Kembali ke Bergabung"
+    }
+  }
+}
